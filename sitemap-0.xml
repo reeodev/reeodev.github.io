@@ -3,6 +3,7 @@
   <url><loc>https://reeodev.github.io/</loc></url>
   <url><loc>https://reeodev.github.io/about/yolo</loc></url>
   <url><loc>https://reeodev.github.io/resources/CSS_Tools/generative</loc></url>
+  <url><loc>https://reeodev.github.io/resources/CSS_Tools/references</loc></url>
   <url><loc>https://reeodev.github.io/resources/CSS_Tools/shadow</loc></url>
   <url><loc>https://reeodev.github.io/resources/General_Elements/AI_Tools/ai</loc></url>
   <url><loc>https://reeodev.github.io/resources/General_Elements/AI_Tools/aiOnline</loc></url>
@@ -11,11 +12,14 @@
   <url><loc>https://reeodev.github.io/resources/General_Elements/Design/tools</loc></url>
   <url><loc>https://reeodev.github.io/resources/General_Elements/freeDeployment</loc></url>
   <url><loc>https://reeodev.github.io/resources/General_Elements/readings</loc></url>
+  <url><loc>https://reeodev.github.io/resources/General_Elements/references</loc></url>
   <url><loc>https://reeodev.github.io/resources/General_Elements/ui</loc></url>
   <url><loc>https://reeodev.github.io/resources/HTML_UI/animations</loc></url>
   <url><loc>https://reeodev.github.io/resources/HTML_UI/htmlUtility</loc></url>
+  <url><loc>https://reeodev.github.io/resources/HTML_UI/references</loc></url>
   <url><loc>https://reeodev.github.io/resources/Javascript_Tools/javascript_tools</loc></url>
   <url><loc>https://reeodev.github.io/resources/Javascript_Tools/javascript_utili</loc></url>
+  <url><loc>https://reeodev.github.io/resources/Javascript_Tools/references</loc></url>
   <url><loc>https://reeodev.github.io/resources/React_Utils/React/reactCss</loc></url>
   <url><loc>https://reeodev.github.io/resources/React_Utils/React/utility</loc></url>
   <url><loc>https://reeodev.github.io/resources/React_Utils/common/Generalframework</loc></url>
@@ -23,6 +27,8 @@
   <url><loc>https://reeodev.github.io/resources/React_Utils/native/reactNativeCss</loc></url>
   <url><loc>https://reeodev.github.io/resources/React_Utils/native/utility</loc></url>
   <url><loc>https://reeodev.github.io/resources/React_Utils/recommendations/recommendations</loc></url>
+  <url><loc>https://reeodev.github.io/resources/React_Utils/references</loc></url>
+  <url><loc>https://reeodev.github.io/resources/Vue_Utils/references</loc></url>
   <url><loc>https://reeodev.github.io/resources/Vue_Utils/utilis</loc></url>
   <url><loc>https://reeodev.github.io/resources/Vue_Utils/vueUI</loc></url>
 </urlset>
