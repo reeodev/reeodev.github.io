@@ -2,22 +2,55 @@ name: ci website
 
 on:
   push:
-    branches: "main"
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Install dependencies
+        run: |
+          corepack enable
+          yarn install --frozen-lockfile
+      - name: Type check
+        run: yarn typecheck
+      - name: Build static site
+        run: yarn build
+      - name: Upload static site
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@v7
+        with:
+          name: static-site
+          path: out
+          include-hidden-files: true
+          if-no-files-found: error
+
+  deploy:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v2
-      - name: Install modules with yarn
-        run: yarn
-      - name: Build and export site
-        run: yarn export
-      - name: Add .nojekyll file
-        run: touch ./out/.nojekyll
-      - name: Deploy websitr to branch
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v8
+        with:
+          name: static-site
+          path: out
+      - name: Publish to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
         with:
+          branch: gh-pages
           folder: out

@@ -1,0 +1,14 @@
+@layer theme, base, mantine, components, utilities;
+
+@import 'tailwindcss';
+@import '@mantine/core/styles.layer.css';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+:root {
+  --color-fd-primary: hsl(200 90% 36%);
+}
+
+.dark {
+  --color-fd-primary: hsl(68 82% 65%);
+}
