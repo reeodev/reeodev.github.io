@@ -15,10 +15,6 @@ These websites can be references for your design ideas
 - An online editor for exploring TypeScript and JavaScript.  
 [https://www.typescriptlang.org/play/](https://www.typescriptlang.org/play/)
 
-### - tsconfig.xyz
-- Generate tsconfig.json files with sensible defaults.  
-[https://tsconfig.xyz/](https://tsconfig.xyz/)
-
 ## Code Quality
 
 ### - ESLint

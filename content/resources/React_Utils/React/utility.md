@@ -158,10 +158,6 @@ https://github.com/wojtekmaj/react-clock
 -  hCaptcha Component Library for ReactJS and Preact.            
 https://github.com/hCaptcha/react-hcaptcha 
 
-### - react-math-keyboard       
--  A customizable math keyboard for React.               
-https://github.com/krirkrirk/react-math-keyboard 
-
 ### - react-day-picker         
 -  DayPicker is a customizable date picker component for React, with native TypeScript support.                 
 https://github.com/gpbl/react-day-picker  
@@ -268,10 +264,6 @@ https://sugar-high.vercel.app/
 
 
 ## Payment
-### - react-paypal-js  
-- React components for the PayPal JS SDK.   
-[https://github.com/paypal/react-paypal-js](https://github.com/paypal/react-paypal-js)  
-
 ### - React Stripe.js  
 - React components for Stripe.js and Stripe Elements.     
 [https://stripe.com/docs/stripe-js/react](https://stripe.com/docs/stripe-js/react)  
@@ -503,10 +495,6 @@ https://www.npmjs.com/package/react-query
 
 
 ## Navigate
-### - react-router-dom      
--  React Router side routing".        
-https://reactrouter.com/en/main     
-
 ### - TanStack Router       
 -  Modern and scalable routing for React applications.        
 https://tanstack.com/router/latest    

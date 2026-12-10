@@ -12,3 +12,22 @@
 .dark {
   --color-fd-primary: hsl(68 82% 65%);
 }
+
+/* Home hero: the screenshot wall drifts (one column up, one down) and the colour glows breathe. */
+@keyframes home-wall-up {
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes home-wall-down {
+  from {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes home-glow {
+  50% {
+    transform: translate3d(3%, 4%, 0) scale(1.1);
+  }
+}

@@ -82,10 +82,6 @@ These websites can be references for your design ideas.
 - The Most Versatile JavaScript Animated Typing Utility on the Planet.    
 [https://github.com/alexmacarthur/typeit](https://github.com/alexmacarthur/typeit)
 
-### - ztext.js
-- 3D typography for the web. Works with every font.      
-[https://bennettfeely.com/ztext/](https://bennettfeely.com/ztext/)
-
 ### - codejar
 - An embeddable code editor for the browser.     
 [https://github.com/antonmedv/codejar](https://github.com/antonmedv/codejar)  
@@ -113,10 +109,6 @@ These websites can be references for your design ideas.
 ### - Vanta.js
 - Animated website backgrounds in a few lines of code.    
 [https://www.vantajs.com/?effect=dots](https://www.vantajs.com/?effect=dots)
-
-### - voxel.css
-- makes 3D rendering easy.    
-[http://voxelcss.com/](http://voxelcss.com/)
 
 ## Audio related
 ### - howler.js

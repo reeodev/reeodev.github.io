@@ -118,10 +118,6 @@ https://github.com/XiaoMi/hiui
 - Build Windows fluent UI apps using ReactJS.             
 [https://github.com/virtualvivek/react-windows-ui](https://github.com/virtualvivek/react-windows-ui)
 
-### - geist   
-- An open source design system for building modern websites and applications.                   
-https://geist-ui.dev/en-us 
-
 ### - React Winplaza 98     
 - React components for creating a Win98-like web interface.                     
 https://github.com/lisandro52/react-winplaza-98      
@@ -153,10 +149,6 @@ https://ui.shadcn.com/
 ### - react-pro-sidebar        
 - React Pro Sidebar provides a set of components for creating high level and customizable side navigation.                           
 https://github.com/azouaoui-med/react-pro-sidebar    
-
-### - camome ui         
-- Light weight, accessibleUI framework for React and CSS.                             
-https://camome.net/    
 
 ### - baseweb         
 - A React Component library implementing the Base design language.                               
@@ -248,10 +240,6 @@ https://github.com/geosigno/simpleParallax.js
 ### - react-three-fiber
 - react-three-fiber is a React renderer for threejs.  
 [https://github.com/pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) 
-
-### - react-spring
-- bring your components to life with simple spring animation primitives.    
-[https://react-spring.io/basics](https://react-spring.io/basics) 
 
 ### - codesurfer
 - Code Surfer adds code highlighting, code zooming, code scrolling, code focusing, code morphing to MDX Deck slides.  
@@ -435,10 +423,6 @@ https://stur86.github.io/nine-patch-react/
 - Library showing animation of number changes in react.js.      
 [https://github.com/heyman333/react-animated-numbers](https://github.com/heyman333/react-animated-numbers)
 
-### - Mantine Notifications  
-- Mantine notifications system.        
-[https://mantine.dev/others/notifications/](https://mantine.dev/others/notifications/)
-
 ### - React-Toastify  
 - React notification made easy.        
 [https://github.com/fkhadra/react-toastify](https://github.com/fkhadra/react-toastify)
@@ -605,10 +589,6 @@ https://github.com/reactchartjs/react-chartjs-2
 ### - react-charts  
 - Simple, immersive & interactive charts for React.  
 [https://github.com/TanStack/react-charts](https://github.com/TanStack/react-charts)   
-
-### - Recharts 
-- A composable charting library built on React components.  
-[https://recharts.org/en-US/](https://recharts.org/en-US/)  
 
 ### - react-apexcharts 
 - 📊 React Component for ApexCharts.    
