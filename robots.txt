@@ -1,9 +1,5 @@
-# *
-User-agent: *
+User-Agent: *
 Allow: /
 
-# Host
-Host: https://github.com/reeodev/reeodev.github.io
-
-# Sitemaps
-Sitemap: https://github.com/reeodev/reeodev.github.io/sitemap.xml
+Host: https://reeodev.github.io
+Sitemap: https://reeodev.github.io/sitemap.xml
