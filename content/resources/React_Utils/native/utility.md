@@ -52,7 +52,22 @@ https://github.com/expo/router
 - 🧍‍♂️ React Native + Next.js, unified.      
 https://github.com/nandorojo/solito    
 
+### - React Navigation
+- Routing and navigation for React Native.  
+https://reactnavigation.org/
+
 ## Tools   
 ### Flipper     
 - A desktop debugging platform for mobile developers.    
 https://github.com/facebook/flipper  
+
+## UI & gesture
+
+### - react-native-svg
+- SVG rendering for React Native.  
+https://github.com/software-mansion/react-native-svg
+
+### - react-native-gesture-handler
+- Native gesture handling for React Native.  
+https://docs.swmansion.com/react-native-gesture-handler/
+

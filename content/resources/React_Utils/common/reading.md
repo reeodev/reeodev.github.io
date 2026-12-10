@@ -21,6 +21,14 @@ https://github.com/LukasMasuch/best-of-react#animations
 https://github.com/enaqx/awesome-react   
 
 
+### - React TypeScript Cheatsheet
+- Cheatsheet for typing React components.  
+https://react-typescript-cheatsheet.netlify.app/
+
+### - React Docs - Learn
+- Official step by step tutorial for modern React.  
+https://react.dev/learn
+
 ## Blog
 ### - TkDodo's blog     
 https://tkdodo.eu/blog/  
@@ -36,6 +44,18 @@ https://blog.maximeheckel.com/
 
 ### - robinwieruch     
 https://www.robinwieruch.de/blog/
+
+### - Josh W. Comeau
+- Interactive articles on React, CSS and animation.  
+https://www.joshwcomeau.com/
+
+### - Kent C. Dodds
+- Testing, patterns and React fundamentals.  
+https://kentcdodds.com/blog
+
+### - Developer Way
+- Advanced React architecture and performance.  
+https://www.developerway.com/
 
 ## Weekly
 ### - React Status       

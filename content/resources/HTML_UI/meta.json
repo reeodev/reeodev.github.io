@@ -1,4 +1,9 @@
 {
   "title": "📄 HTML",
-  "pages": ["animations", "htmlUtility", "..."]
+  "pages": [
+    "references",
+    "animations",
+    "htmlUtility",
+    "..."
+  ]
 }

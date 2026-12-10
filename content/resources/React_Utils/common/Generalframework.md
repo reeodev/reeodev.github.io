@@ -51,6 +51,10 @@ https://github.com/ctrlplusb/easy-peasy
 - Super fast and powerful state library for JavaScript apps.              
 https://github.com/LegendApp/legend-state   
 
+### - Nanostores
+- Tiny state manager that works across frameworks.  
+https://github.com/nanostores/nanostores
+
 ## General framework
 ### Next.js
 - The React Framework for Production.  
@@ -69,6 +73,14 @@ https://vitejs.dev/
 https://remix.run/    
 
 
+### - React Router
+- The official router for React, now a full stack framework.  
+https://reactrouter.com/
+
+### - Expo
+- Framework for building React Native apps.  
+https://expo.dev/
+
 ## Desktop apps development
 ### - tauri
 - Build smaller, faster, and more secure desktop applications with a web frontend.  
@@ -77,6 +89,10 @@ https://github.com/tauri-apps/tauri
 ### - neutralinojs
 - Portable and lightweight cross-platform desktop application development framework.  
 https://github.com/neutralinojs/neutralinojs  
+
+### - Electron
+- Build cross platform desktop apps with web technology.  
+https://www.electronjs.org/
 
 ## Desktop Extention
 ### - plasmo
@@ -93,6 +109,10 @@ https://docusaurus.io/
 - Next.js Static Site Generator.         
 https://nextra.site/    
 
+
+### - Fumadocs
+- Docs framework built on Next.js and MDX.  
+https://fumadocs.vercel.app/
 
 ## React related framework
 ### qwik  
@@ -118,3 +138,18 @@ https://million.dev/
 ### Pake      
 - 🤱🏻 Turn any webpage into a desktop app with Rust.           
 https://github.com/tw93/Pake?tab=readme-ov-file    
+
+## Data fetching
+
+### - TanStack Query
+- Async state management: caching, refetching and mutations.  
+https://tanstack.com/query/latest
+
+### - SWR
+- React hooks for data fetching with stale-while-revalidate.  
+https://swr.vercel.app/
+
+### - Apollo Client
+- GraphQL client with normalized caching.  
+https://www.apollographql.com/docs/react
+

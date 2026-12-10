@@ -23,6 +23,14 @@ These websites can be references for your design ideas.
 [https://github.com/pqina/flip/](https://github.com/pqina/flip/)
 
 
+### - GSAP
+- Industry standard animation library for the web.  
+https://gsap.com/
+
+### - Rive
+- Design and run interactive animations in real time.  
+https://rive.app/
+
 ## Click / Hover interaction
 ### - micron.js
 - Add Interactions to different DOM Elements.  
@@ -55,6 +63,14 @@ These websites can be references for your design ideas.
 [https://www.embla-carousel.com/](https://www.embla-carousel.com/)  
 
 
+### - Lenis
+- Lightweight smooth scroll library.  
+https://github.com/darkroomengineering/lenis
+
+### - Locomotive Scroll
+- Smooth scrolling with parallax and in-view detection.  
+https://github.com/locomotivemtl/locomotive-scroll
+
 ## Swip / Drag effect
 ### - Swiper
 - The Most Modern Mobile Touch Slider.      
@@ -68,6 +84,10 @@ These websites can be references for your design ideas.
 ### - sweetalert2
 - A beautiful, responsive, customizable, accessible (WAI-ARIA) replacement for JavaScript's popup boxes. 
 [https://sweetalert2.github.io/](https://sweetalert2.github.io/)
+
+### - Toastify JS
+- Tiny toast notifications with no dependencies.  
+https://github.com/apvarun/toastify-js
 
 ## Text effect
 ### - typed.js
@@ -87,6 +107,10 @@ These websites can be references for your design ideas.
 [https://github.com/antonmedv/codejar](https://github.com/antonmedv/codejar)  
 
 
+### - Splitting.js
+- Split text into elements for staggered CSS effects.  
+https://splitting.js.org/
+
 ## Data visualization
 ### - Chart.js
 - Simple yet flexible JavaScript charting for designers & developers.  
@@ -105,10 +129,26 @@ These websites can be references for your design ideas.
 [https://github.com/microsoft/monaco-editor](https://github.com/microsoft/monaco-editor)
 
 
+### - ECharts
+- Apache charting library with rich chart types.  
+https://echarts.apache.org/
+
+### - Plotly.js
+- Charting library for statistical and scientific charts.  
+https://plotly.com/javascript/
+
 ## 3D related
 ### - Vanta.js
 - Animated website backgrounds in a few lines of code.    
 [https://www.vantajs.com/?effect=dots](https://www.vantajs.com/?effect=dots)
+
+### - Three.js
+- The most popular library for WebGL 3D scenes.  
+https://threejs.org/
+
+### - Babylon.js
+- Full 3D engine with physics and editor tooling.  
+https://www.babylonjs.com/
 
 ## Audio related
 ### - howler.js

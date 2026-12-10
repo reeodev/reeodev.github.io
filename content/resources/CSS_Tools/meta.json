@@ -1,4 +1,9 @@
 {
   "title": "🎨 CSS",
-  "pages": ["generative", "shadow", "..."]
+  "pages": [
+    "references",
+    "generative",
+    "shadow",
+    "..."
+  ]
 }

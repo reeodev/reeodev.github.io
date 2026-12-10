@@ -27,6 +27,18 @@ These websites can be references for your design ideas
 - 💬 The most complete chat UI for React Native.        
 https://github.com/FaridSafi/react-native-gifted-chat    
 
+### - NativeWind
+- Tailwind CSS syntax for React Native.  
+https://www.nativewind.dev/
+
+### - gluestack-ui
+- Universal components with Tailwind styling.  
+https://gluestack.io/
+
+### - Restyle
+- Type safe styling system from Shopify.  
+https://shopify.github.io/restyle/
+
 ## Animations
 ### - @legendapp/motion
 - declarative animations library for React Native, to make it easy to transition between styles without needing to manage animations.    

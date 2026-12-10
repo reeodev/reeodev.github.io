@@ -12,11 +12,9 @@ import {
   IconBrandVue,
   IconPlayerPause,
   IconPlayerPlay,
-  IconSearch,
   type TablerIcon,
 } from '@tabler/icons-react';
 import BoringAvatar from 'boring-avatars';
-import { useSearchContext } from 'fumadocs-ui/contexts/search';
 import Link from 'next/link';
 import { useState } from 'react';
 import { resourceUrls } from '@/lib/navigation';
@@ -163,7 +161,6 @@ function Shot({ shot }: { shot: Shot }) {
 }
 
 export default function HomePage() {
-  const { enabled: searchEnabled, hotKey, setOpenSearch } = useSearchContext();
   const [wallPaused, setWallPaused] = useState(false);
 
   return (
@@ -189,28 +186,14 @@ export default function HomePage() {
             </p>
 
             <div className={`mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row ${fadeIn[240]}`}>
-              {searchEnabled && (
-                <button
-                  type="button"
-                  onClick={() => setOpenSearch(true)}
-                  className={`${buttonBase} bg-fd-primary text-fd-primary-foreground hover:bg-fd-primary/80 sm:w-72 sm:justify-start`}
-                >
-                  <IconSearch size={20} aria-hidden />
-                  Find a reference
-                  {hotKey.length > 0 && (
-                    <span className="ms-auto hidden items-center gap-0.5 sm:inline-flex">
-                      {hotKey.map((key, index) => (
-                        <kbd
-                          key={index}
-                          className="rounded bg-black/15 px-1.5 py-0.5 text-[13px] leading-none font-medium"
-                        >
-                          {key.display}
-                        </kbd>
-                      ))}
-                    </span>
-                  )}
-                </button>
-              )}
+              <Link
+                href={resourceUrls.general}
+                className={`${buttonBase} bg-fd-primary text-fd-primary-foreground hover:bg-fd-primary/80 sm:w-72 sm:justify-start`}
+              >
+                <IconApps size={20} aria-hidden />
+                Find a reference
+                <IconArrowRight size={18} aria-hidden className="ms-auto shrink-0" />
+              </Link>
               <Link href="#topics" className={`${buttonBase} border border-fd-border hover:bg-fd-accent`}>
                 Browse topics
               </Link>

@@ -191,6 +191,18 @@ https://github.com/TypeCellOS/BlockNote
 https://github.com/JamesBrill/react-speech-recognition   
 
 
+### - react-dropzone
+- Drag and drop file uploads with hooks.  
+https://react-dropzone.js.org/
+
+### - react-textarea-autosize
+- Textarea that grows with its content.  
+https://github.com/Andarist/react-textarea-autosize
+
+### - react-hotkeys-hook
+- Keyboard shortcuts with hooks.  
+https://github.com/JohannesKlauss/react-hotkeys-hook
+
 ## Loading / Progress
 ### - react-lazyload    
 - Lazy load your component, image or anything matters the performance.      
@@ -471,6 +483,22 @@ https://github.com/antonioru/beautiful-react-hooks
 -  Pyodide is a Python distribution for the browser and Node.js based on WebAssembly.          
 https://github.com/pyodide/pyodide  
 
+### - react-use
+- Large collection of essential React hooks.  
+https://github.com/streamich/react-use
+
+### - clsx
+- Tiny utility for conditional class names.  
+https://github.com/lukeed/clsx
+
+### - tailwind-merge
+- Merge Tailwind classes without style conflicts.  
+https://github.com/dcastil/tailwind-merge
+
+### - nuqs
+- Type safe URL query state for React.  
+https://nuqs.47ng.com/
+
 ## AI / ML / DL
 ### - Vercel AI SDK
 -  An open source library for building AI-powered user interfaces.  
@@ -494,6 +522,14 @@ https://hyperfetch.bettertyped.com/
 https://www.npmjs.com/package/react-query    
 
 
+### - Axios
+- Promise based HTTP client for browsers and Node.  
+https://axios-http.com/
+
+### - ky
+- Tiny fetch wrapper with retries and hooks.  
+https://github.com/sindresorhus/ky
+
 ## Navigate
 ### - TanStack Router       
 -  Modern and scalable routing for React applications.        
@@ -503,3 +539,8 @@ https://tanstack.com/router/latest
 ### - watermark-js-plus        
 -  watermark for the browser.          
 https://github.com/zhensherlock/watermark-js-plus          
+
+### - react-error-boundary
+- Reusable error boundaries with sensible defaults.  
+https://github.com/bvaughn/react-error-boundary
+

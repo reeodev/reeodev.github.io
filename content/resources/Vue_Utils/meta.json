@@ -1,4 +1,9 @@
 {
   "title": "🟩 Vue",
-  "pages": ["vueUI", "utilis", "..."]
+  "pages": [
+    "references",
+    "vueUI",
+    "utilis",
+    "..."
+  ]
 }

@@ -14,6 +14,26 @@ These websites can be references for your design ideas
 - Tiny and powerful JavaScript full-text search engine for browser and Node.     
 [https://github.com/lucaong/minisearch](https://github.com/lucaong/minisearch)
 
+### - date-fns
+- Modern date utility library with tree shaking.  
+https://date-fns.org/
+
+### - Day.js
+- 2kB date library with a Moment.js compatible API.  
+https://day.js.org/
+
+### - Lodash
+- Utility library for arrays, objects and functions.  
+https://lodash.com/
+
+### - Validator.js
+- String validators and sanitizers.  
+https://github.com/validatorjs/validator.js
+
+### - uuid
+- RFC compliant UUID generation.  
+https://github.com/uuidjs/uuid
+
 ## Generative
 ### - nanoid
 - A tiny (130 bytes), secure, URL-friendly, unique string ID generator for JavaScript.   
@@ -50,6 +70,18 @@ https://github.com/sindresorhus/wallpaper
 https://github.com/webtoon/psd      
 
 
+### - Papa Parse
+- CSV parser with streaming and worker support.  
+https://www.papaparse.com/
+
+### - ExcelJS
+- Read and write Excel workbooks.  
+https://github.com/exceljs/exceljs
+
+### - pdf-lib
+- Create and modify PDFs in JavaScript.  
+https://pdf-lib.js.org/
+
 ## Live related  
 ### - WebRTC
 - Web applications and sites to capture and optionally stream audio and/or video media.   
@@ -59,6 +91,14 @@ https://github.com/webtoon/psd
 - Bidirectional and low-latency communication for every platform.     
 [https://socket.io/](https://socket.io/)
 
+
+### - ws
+- Fast WebSocket client and server for Node.js.  
+https://github.com/websockets/ws
+
+### - PeerJS
+- WebRTC peer connections with a simple API.  
+https://peerjs.com/
 
 ## Mail services  
 ### - Nodemailer  
@@ -121,6 +161,10 @@ https://github.com/webtoon/psd
 https://github.com/ChrisCavs/aimless.js     
 
 
+### - Ajv
+- JSON schema validator with compiled validators.  
+https://ajv.js.org/
+
 ## - CLI
 ### - commander.js  
 - node.js command-line interfaces made easy.      
@@ -152,6 +196,18 @@ https://github.com/bokub/chalk-animation
 
 
 
+### - yargs
+- Command line argument parsing with a fluent API.  
+https://yargs.js.org/
+
+### - Ora
+- Elegant terminal spinners.  
+https://github.com/sindresorhus/ora
+
+### - Inquirer.js
+- Interactive command line prompts.  
+https://github.com/SBoudrias/Inquirer.js
+
 ## - Others
 ### - JS-Interpreter  
 - A sandboxed JavaScript interpreter in JavaScript.        
@@ -160,3 +216,12 @@ https://github.com/bokub/chalk-animation
 ### - vm2    
 - Advanced vm/sandbox for Node.js.          
 [https://github.com/patriksimek/vm2](https://github.com/patriksimek/vm2)  
+
+### - Puppeteer
+- Control headless Chrome from Node.js.  
+https://pptr.dev/
+
+### - Cheerio
+- jQuery-like HTML parsing and scraping.  
+https://cheerio.js.org/
+

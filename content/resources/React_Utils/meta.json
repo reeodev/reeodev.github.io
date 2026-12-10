@@ -1,4 +1,11 @@
 {
   "title": "⚛️ React",
-  "pages": ["common", "native", "React", "recommendations", "..."]
+  "pages": [
+    "references",
+    "common",
+    "native",
+    "React",
+    "recommendations",
+    "..."
+  ]
 }

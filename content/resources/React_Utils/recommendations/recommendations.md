@@ -19,3 +19,18 @@ Here's are some of the tools that you may / should add to the project.
 ### - react-generate-comp 
 - Generate React components in current execute directory by typing with CLI.      
 [https://www.npmjs.com/package/react-generate-comp](https://www.npmjs.com/package/react-generate-comp) 
+
+## React tooling
+
+### - Why Did You Render
+- Notifies about avoidable re-renders.  
+https://github.com/welldone-software/why-did-you-render
+
+### - eslint-plugin-react
+- React specific linting rules.  
+https://github.com/jsx-eslint/eslint-plugin-react
+
+### - React Compiler
+- Automatic memoization compiler for React apps.  
+https://react.dev/learn/react-compiler
+
