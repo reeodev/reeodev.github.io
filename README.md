@@ -48,37 +48,6 @@ yarn dev          # http://localhost:3000
 | `yarn start` | Preview the built `out/` directory |
 | `yarn typecheck` | `next typegen` plus `tsc --noEmit` |
 
-## Writing content
-
-Articles live in `content/resources/<Category>/` as `.mdx` (or `.md`). Folder and file
-names form the public URLs, casing included, so rename deliberately.
-
-```mdx
----
-title: 👤 Shadow
-heading: "Shadow"
----
-
-Optional intro text.
-
-## Box shadows
-### - CSS Scan
-[https://getcssscan.com/css-box-shadow-examples](https://getcssscan.com/css-box-shadow-examples)
-![preview](/img/cssScanShadow.jpg)
-```
-
-Every folder can hold a `meta.json` that pins the sidebar order; `"..."` leaves the
-remaining pages after the listed ones:
-
-```json
-{
-  "pages": ["General_Elements", "HTML_UI", "CSS_Tools", "Javascript_Tools", "React_Utils", "Vue_Utils", "..."]
-}
-```
-
-Search is generated from the same source and served as a static index at
-`/api/search/index.json`, so new pages need no extra registration.
-
 ## Settings
 
 | Setting | Where |
@@ -91,15 +60,6 @@ Search is generated from the same source and served as a static index at
 | Google Search Console token | `app/layout.tsx` |
 | Content schema (`title`, optional `heading`) | `lib/source.ts` |
 
-## Deployment
-
-Pushing to `main` (or opening a pull request) runs `.github/workflows/ci.yml`: it
-type-checks, builds the static site, then publishes `out/` to the `gh-pages` branch.
-`public/.nojekyll` keeps Next.js assets from being filtered by GitHub Pages.
-
-Building on Windows can emit `.txt` export files in nested folders; `postbuild` repairs
-the paths so the deployed site works.
-
 ## License
 
-[MIT](LICENSE) © 2024–present Reemo Ng
+[MIT](LICENSE) © 2026–present Reemo Ng
