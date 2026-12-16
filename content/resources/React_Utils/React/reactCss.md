@@ -1,14 +1,14 @@
 ---
 title: 🎨 React CSS
-heading: "framework"
+heading: "CSS Frameworks"
 ---
 
-These websites can be references for your design ideas 
+React UI libraries, frameworks and component collections. 
 
-## General framework
+## UI Frameworks
 ### - MUI
 - The React UI library you always wanted.  
-[https://mui.com/zh/](https://mui.com/zh/)
+[https://mui.com/](https://mui.com/)
 
 ### - Mantine `(Recommended)`
 - Build fully functional accessible web applications faster than ever.  
@@ -18,12 +18,12 @@ These websites can be references for your design ideas
 - Build exceptional React apps with blazing speed.    
 https://www.prismane.io/    
 
-### - Ui aceternity  
+### - Aceternity UI  
 - Make your websites look 10x better.      
 https://ui.aceternity.com/  
  
 ### - React Bootstrap
-- The most popular front-end framework Rebuilt for React.  
+- The most popular front-end framework, rebuilt for React.  
 [https://react-bootstrap.github.io/](https://react-bootstrap.github.io/)  
 
 ### - Tailwind CSS
@@ -34,7 +34,7 @@ https://ui.aceternity.com/
 - The most popular, free and open-source Tailwind CSS component library.  
 [https://daisyui.com/](https://daisyui.com/) 
 
-### - chakrauUI `(Recommended)`
+### - Chakra UI `(Recommended)`
 -  Create accessible React apps with speed.  
 [https://chakra-ui.com/](https://chakra-ui.com/)  
 
@@ -47,35 +47,31 @@ https://ui.aceternity.com/
 [https://primer.style/react/](https://primer.style/react/)  
 
 ### - React95
-- Refreshed Windows95 UI components for your modern React apps.Built with styled-components 💅      
+- Refreshed Windows 95 UI components for your modern React apps. Built with styled-components 💅      
 [https://github.com/arturbien/React95](https://github.com/arturbien/React95)  
 
 ### - Blueprint
-- A React-based UI toolkit for the web      
+- A React-based UI toolkit for the web.      
 [https://blueprintjs.com/](https://blueprintjs.com/)  
 
 ### - Fluent UI
-- A collection of UX frameworks for creating beautiful, cross-platform apps that share code, design, and interaction behavior by Microsoft.     
+- A collection of UX frameworks from Microsoft for creating beautiful, cross-platform apps that share code, design, and interaction behavior.     
 [https://developer.microsoft.com/en-us/fluentui#/](https://developer.microsoft.com/en-us/fluentui#/)  
 
 ### - Evergreen
 - Evergreen is a React UI Framework for building ambitious products on the web. Brought to you by Segment.       
 [https://evergreen.segment.com/](https://evergreen.segment.com/)  
 
-### - primitives
-- An open-source UI component library for building high-quality, accessible design systems and web apps.        
-[https://github.com/radix-ui/primitives](https://github.com/radix-ui/primitives)  
-
-### - nextui `(Recommended)`
-- Make beautiful websites regardless of your design experience (Best for next.js).         
-[https://nextui.org/](https://nextui.org/)  
+### - HeroUI (formerly NextUI) `(Recommended)`
+- Make beautiful websites regardless of your design experience. Best for Next.js.         
+[https://www.heroui.com/](https://www.heroui.com/)  
 
 ### - React Suite
 - A suite of React components, sensible UI design, and a friendly development experience.        
 [https://rsuitejs.com/](https://rsuitejs.com/)
 
 ### - Tamagui   
-- Universal design systems for React Native & Web, faster.      
+- Universal design system for React Native and web, faster.      
 [https://tamagui.dev/](https://tamagui.dev/) 
 
 ### - React Spectrum   
@@ -83,39 +79,35 @@ https://ui.aceternity.com/
 [https://react-spectrum.adobe.com/react-spectrum/index.html](https://react-spectrum.adobe.com/react-spectrum/index.html) 
 
 ### - PrimeReact  
-- PrimeReact is a rich set of open source UI Components for React.          
+- PrimeReact is a rich set of open-source UI components for React.          
 [https://www.primefaces.org/primereact/](https://www.primefaces.org/primereact/) 
 
 ### - TDesign  
 - Enterprise Design System.            
 https://tdesign.tencent.com/  
 
-### - arco    
-- Intelligent design system Connect swift experience.  
+### - Arco Design    
+- Intelligent design system for creating consistent, efficient experiences.  
 https://arco.design/en-US  
 
 ### - titian      
 - Titian Design Kit.  
 https://titian.design.weimob.com/docs/react/components/start/quick-start
 
-### - semi design        
-- Defines a set of mid-back design and front-end basic components, helping us to more easily create a more consistent user experience.    
+### - Semi Design        
+- A set of design and front-end components for mid- and back-office applications, helping create a consistent user experience.    
 https://semi.design/en-US/start/getting-started
 
-### - didi      
-- Mobile component library designed for financial scenarios，which is based on Vue.js. It has been actually applied to more than 10 products in the four major financial business segments of DiDi Chuxing.    
-https://didi.github.io/mand-mobile/#/en-US/docs/introduce  
-
-### - hiui       
-- HIUI is a solution that is adequate for the fomulation and implementation of interaction and UI design standard for front, middle and backend.   
+### - HIUI       
+- A solution for formulating and implementing interaction and UI design standards for front-end, mid-office and back-end systems.   
 https://github.com/XiaoMi/hiui   
 
 ### - react-chat-elements   
-- Reactjs chat elements chat UI, react chat components.          
+- React chat UI components.          
 [https://github.com/Detaysoft/react-chat-elements](https://github.com/Detaysoft/react-chat-elements) 
 
 ### - react-windows-ui   
-- Build Windows fluent UI apps using ReactJS.             
+- Build Windows Fluent UI apps using ReactJS.             
 [https://github.com/virtualvivek/react-windows-ui](https://github.com/virtualvivek/react-windows-ui)
 
 ### - React Winplaza 98     
@@ -123,15 +115,15 @@ https://github.com/XiaoMi/hiui
 https://github.com/lisandro52/react-winplaza-98      
 
 ### - react-modal-sheet    
-- Flexible bottom sheet component built with Framer Motion to provide buttery smooth UX while keeping accessibility in mind 🪐.                      
+- Flexible bottom sheet component built with Framer Motion to provide buttery-smooth UX while keeping accessibility in mind 🪐.                      
 https://github.com/Temzasse/react-modal-sheet   
 
 ### - gestalt   
 - Gestalt is Pinterest’s design system.                   
 https://gestalt.pinterest.systems/home  
 
-### - master.co     
-- A Virtual CSS language with enhanced syntax.                     
+### - Master CSS     
+- A virtual CSS language with enhanced syntax.                     
 https://css.master.co/#design  
 
 ### - tremor `(Recommended)`    
@@ -143,18 +135,18 @@ https://www.tremor.so/
 https://xstyled.dev/  
 
 ### - shadcn/ui      
-- Re-usable components built using Radix UI and Tailwind CSS.                           
+- Reusable components built using Radix UI and Tailwind CSS.                           
 https://ui.shadcn.com/   
 
 ### - react-pro-sidebar        
-- React Pro Sidebar provides a set of components for creating high level and customizable side navigation.                           
+- React Pro Sidebar provides a set of components for creating high-level and customizable side navigation.                           
 https://github.com/azouaoui-med/react-pro-sidebar    
 
 ### - baseweb         
-- A React Component library implementing the Base design language.                               
+- A React component library implementing the Base design language.                               
 https://github.com/uber/baseweb     
 
-### - ariakit         
+### - Ariakit         
 - Toolkit for building accessible web apps with React.                                 
 https://github.com/ariakit/ariakit   
 
@@ -166,8 +158,8 @@ https://github.com/grommet/grommet
 - Elastic UI Framework 🙌.                                   
 https://github.com/elastic/eui 
 
-### - rewind-ui             
-- A fully customizable React-TailwindCSS component library Expressive, variant driven styling and configuration.                       
+### - Rewind UI             
+- A fully customizable React and Tailwind CSS component library with expressive, variant-driven styling and configuration.                       
 https://rewind-ui.dev/  
 
 ### - Radix UI
@@ -214,11 +206,11 @@ https://gsnoopy.github.io/react-old-icons/
 [https://github.com/oliviertassinari/react-swipeable-views](https://github.com/oliviertassinari/react-swipeable-views) 
 
 ### - cursify    
-- the only cursor animation you need.   
+- The only cursor animation you need.   
 https://cursify.vercel.app/get-started   
 
 ### - react-magic-motion
-- react-magic-motion is a react.js library that ✨ magically animates your components.     
+- A React library that ✨ magically animates your components.     
 https://github.com/Etesam913/react-magic-motion  
 
 ### - react-glow
@@ -226,11 +218,11 @@ https://github.com/Etesam913/react-magic-motion
 https://github.com/codaworks/react-glow   
 
 ### - simpleParallax.js
-- Easy Parallax Effect for React & JavaScript.       
+- Easy parallax effect for React and JavaScript.       
 https://github.com/geosigno/simpleParallax.js    
 
 ### - typeit-react  
--  dynamic typewriter effects to your React applications.  
+- Add dynamic typewriter effects to your React applications.  
 [https://github.com/alexmacarthur/typeit/tree/master/packages/typeit-react](https://github.com/alexmacarthur/typeit/tree/master/packages/typeit-react) 
 
 ### - react-lottie-player
@@ -246,19 +238,19 @@ https://github.com/geosigno/simpleParallax.js
 [https://github.com/lindelof/particles-bg](https://github.com/lindelof/particles-bg) 
 
 ### - react-mouse-particles
-- A mouse particle effect react component.  
+- A mouse particle effect React component.  
 [https://github.com/lindelof/react-mouse-particles](https://github.com/lindelof/react-mouse-particles) 
 
 ### - react-three-fiber
-- react-three-fiber is a React renderer for threejs.  
+- A React renderer for Three.js.  
 [https://github.com/pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) 
 
 ### - codesurfer
-- Code Surfer adds code highlighting, code zooming, code scrolling, code focusing, code morphing to MDX Deck slides.  
+- Code Surfer adds code highlighting, zooming, scrolling, focusing, and morphing to MDX Deck slides.  
 [https://codesurfer.pomb.us/](https://codesurfer.pomb.us/)  
 
 ### - Spline
-- 🌈 Spline is a friendly 3d collaborative design tool for the web.    
+- 🌈 Spline is a friendly 3D collaborative design tool for the web.    
 [https://github.com/splinetool/react-spline](https://github.com/splinetool/react-spline)  
 
 ### - react-rewards
@@ -274,7 +266,7 @@ https://github.com/geosigno/simpleParallax.js
 [https://github.com/nolimits4web/atropos/](https://github.com/nolimits4web/atropos/)       
  
 ### - react-page-transition  
-- A React component that makes it easy to use the page transitions from the Codedrops page transitions demo with React.            
+- A React component that makes it easy to use the page transitions from the Codrops page transitions demo.            
 [https://github.com/Steveeeie/react-page-transition](https://github.com/Steveeeie/react-page-transition)   
 
 ### - pagination  
@@ -294,7 +286,7 @@ https://github.com/react-component/pagination
 https://github.com/kevinfarrugia/react-glider     
     
 ### - react-quick-pinch-zoom       
-- A react component that providing multi-touch gestures for zooming and dragging on any DOM element.      
+- A React component that provides multi-touch gestures for zooming and dragging on any DOM element.      
 https://github.com/retyui/react-quick-pinch-zoom          
  
 ### - react-countup     
@@ -310,11 +302,11 @@ https://github.com/retyui/react-quick-pinch-zoom
 [https://github.com/ulitcos/react-canvas-confetti](https://github.com/ulitcos/react-canvas-confetti)   
 
 ### - react-hover     
-- React hover --- make hover easy.           
+- A React library that makes hover effects easy.           
 [https://github.com/cht8687/react-hover](https://github.com/cht8687/react-hover)   
 
 ### - react-text-transition     
-- About Animate your text change.             
+- Animate your text changes.             
 [https://github.com/WinterCore/react-text-transition](https://github.com/WinterCore/react-text-transition)    
 
 ### - image     
@@ -322,11 +314,11 @@ https://github.com/retyui/react-quick-pinch-zoom
 [https://github.com/react-component/image](https://github.com/react-component/image)   
 
 ### - fancycomponents         
-- Make your website fancy  
+- Make your website fancy.  
 https://www.fancycomponents.dev/       
 
 ### - react-easy-infinite-scroll-hook     
-- A react hook that makes it easy to add infinite scroll to any component.                 
+- A React hook that makes it easy to add infinite scroll to any component.                 
 [https://github.com/vdmrgv/react-easy-infinite-scroll-hook](https://github.com/vdmrgv/react-easy-infinite-scroll-hook)    
 
 ### - fireworks-js      
@@ -346,7 +338,7 @@ https://www.fancycomponents.dev/
 [https://github.com/rpearce/react-medium-image-zoom](https://github.com/rpearce/react-medium-image-zoom)      
        
 ### - watching-you       
-- watching-you is a javascript library for building animations that watch anything on DOM 👀.                             
+- A JavaScript library for building animations that watch anything on the DOM 👀.                             
 [https://github.com/jj811208/watching-you](https://github.com/jj811208/watching-you)   
 
 ### - react-inner-image-zoom         
@@ -354,7 +346,7 @@ https://www.fancycomponents.dev/
 [https://github.com/laurenashpole/react-inner-image-zoom](https://github.com/laurenashpole/react-inner-image-zoom)      
 
 ### - react-advanced-cropper          
-- To create croppers that exactly suited for your website design.                                 
+- Create croppers exactly suited to your website design.                                 
 https://github.com/advanced-cropper/react-advanced-cropper    
 
 ### - react-easy-crop             
@@ -362,11 +354,11 @@ https://github.com/advanced-cropper/react-advanced-cropper
 https://github.com/ValentinH/react-easy-crop       
 
 ### - react-flip-move          
-- Effortless animation between DOM changes (eg. list reordering) using the FLIP technique.                                  
+- Effortless animation between DOM changes (e.g. list reordering) using the FLIP technique.                                  
 [https://github.com/joshwcomeau/react-flip-move](https://github.com/joshwcomeau/react-flip-move)    
 
 ### - react-useanimations          
-- React-useanimations is a collection of free animated open source icons for React.js.            
+- React-useanimations is a collection of free animated open-source icons for React.js.            
 [https://github.com/useAnimations/react-useanimations](https://github.com/useAnimations/react-useanimations)      
 
 ### - yet-another-react-lightbox            
@@ -374,7 +366,7 @@ https://github.com/ValentinH/react-easy-crop
 https://github.com/igordanchenko/yet-another-react-lightbox   
 
 ### - react-image-video-gallery             
-- Full featured image and video gallery lightbox component for react.                 
+- Full-featured image and video gallery lightbox component for React.                 
 https://www.lightgalleryjs.com/docs/react-image-video-gallery/   
 
 ### - floating-ui              
@@ -406,7 +398,7 @@ https://github.com/emilkowalski/vaul
 https://github.com/justin-chu/react-fast-marquee       
 
 ### - react-simple-marquee                          
-- Marquee build with React and CSS animation.                            
+- Marquee built with React and CSS animation.                            
 https://github.com/masonwongcs/react-simple-marquee         
 
 ### - @P5-wrapper                           
@@ -414,7 +406,7 @@ https://github.com/masonwongcs/react-simple-marquee
 https://github.com/P5-wrapper/react     
                  
 ### - react-spinners                            
-- A collection of loading spinner components for react.                               
+- A collection of loading spinner components for React.                               
 https://github.com/davidhu2000/react-spinners
 
 ### - spoiled                               
@@ -431,20 +423,20 @@ https://stur86.github.io/nine-patch-react/
 
 
 ### - React Spring
-- Spring physics based animation library.  
+- Spring physics-based animation library.  
 https://www.react-spring.dev/
 
 ### - React Transition Group
 - Transition states for enter and exit animations.  
 https://reactcommunity.org/react-transition-group/
 
-## Alert pop up
-### - sweetalert2-react-content
-- Library showing animation of number changes in react.js.      
+## Alert Pop-ups
+### - react-animated-numbers
+- Library showing animation of number changes in React.js.      
 [https://github.com/heyman333/react-animated-numbers](https://github.com/heyman333/react-animated-numbers)
 
 ### - React-Toastify  
-- React notification made easy.        
+- React notifications made easy.        
 [https://github.com/fkhadra/react-toastify](https://github.com/fkhadra/react-toastify)
 
 ### - react-hot-toast 
@@ -464,9 +456,9 @@ https://sonner.emilkowal.ski/
 [https://github.com/eBay/nice-modal-react](https://github.com/eBay/nice-modal-react)
 
 
-## Scroll & slide effect
+## Scroll & Slide Effects
 ### - react-awesome-reveal
--  adds reveal animations using the Intersection Observer API to detect when the elements appear in the viewport (React AOS).  
+- Adds reveal animations using the Intersection Observer API to detect when elements appear in the viewport (React AOS).  
 [https://github.com/morellodev/react-awesome-reveal](https://github.com/morellodev/react-awesome-reveal)
 
 ### - InfiniteGrid
@@ -478,7 +470,7 @@ https://sonner.emilkowal.ski/
 https://github.com/react-grid-layout/react-grid-layout  
 
 ### - react-intersection-observer
--  React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport. 
+- React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport. 
 [https://github.com/thebuilder/react-intersection-observer#readme](https://github.com/thebuilder/react-intersection-observer#readme)
 
 ### - splide  
@@ -494,11 +486,11 @@ https://github.com/react-grid-layout/react-grid-layout
 [https://github.com/KyleAMathews/react-headroom](https://github.com/KyleAMathews/react-headroom)
 
 ### - react-parallax-tilt 
--  Easily apply tilt hover effect on React components - lightweight/zero dependencies (3kB).     
+- Easily apply a tilt hover effect to React components. Lightweight with zero dependencies (3 kB).     
 [https://github.com/mkosir/react-parallax-tilt](https://github.com/mkosir/react-parallax-tilt)
 
 ### - react-parallax
--  A React Component for parallax effect.       
+-  A React component for parallax effects.       
 [https://github.com/rrutsche/react-parallax](https://github.com/rrutsche/react-parallax)
 
 ### - react-scroll-parallax
@@ -514,15 +506,15 @@ https://github.com/react-grid-layout/react-grid-layout
 [https://github.com/wellyshen/react-cool-dimensions](https://github.com/wellyshen/react-cool-dimensions) 
 
 ### - react-visual-grid  
--  Image Grid / Gallery for React.            
+- Image grid and gallery for React.            
 [https://github.com/prabhuignoto/react-visual-grid](https://github.com/prabhuignoto/react-visual-grid)  
 
 ### - react-image-gallery   
--  IReact carousel image gallery component with thumbnail support 🖼.                
+- React carousel image gallery component with thumbnail support 🖼.                
 https://github.com/xiaolin/react-image-gallery  
 
 ### - muuri    
--  Infinite responsive, sortable, filterable and draggable layouts.              
+- Infinitely responsive, sortable, filterable and draggable layouts.              
 [https://github.com/haltu/muuri](https://github.com/haltu/muuri) 
 
 ### - react-rnd      
@@ -538,7 +530,7 @@ https://github.com/xiaolin/react-image-gallery
 https://github.com/bvaughn/react-resizable-panels      
 
 ### - react-custom-scroll     
--  Easily customize the browser scroll bar with native OS scroll behavior.                  
+- Easily customize the browser scrollbar with native OS scroll behavior.                  
 [https://github.com/rommguy/react-custom-scroll](https://github.com/rommguy/react-custom-scroll)
 
 ### - keen-slider     
@@ -546,11 +538,11 @@ https://github.com/bvaughn/react-resizable-panels
 https://github.com/rcbyr/keen-slider  
 
 ### - react-insta-stories      
--  A React component for Instagram like stories.                     
+- A React component for Instagram-like stories.                     
 https://github.com/mohitk05/react-insta-stories    
 
 ### - scrollytelling  
--  A library for creating Scrollytelling animations, powered by React & GSAP.                    
+- A library for creating scrollytelling animations, powered by React and GSAP.                    
 https://github.com/basementstudio/scrollytelling   
       
 ### - ScrollyVideo.js   
@@ -561,27 +553,27 @@ https://github.com/dkaoster/scrolly-video
 
 ## Calendar & Time
 ### - fullcalendar-react
-- The Most Popular JavaScript Calendar.  
+- The most popular JavaScript calendar.  
 [https://fullcalendar.io/docs/react](https://fullcalendar.io/docs/react)
 
 ### - timeago-react
-- 🕗 Simple and efficient react component to format date with *** time ago statement. eg: '3 hours ago'.    
+- 🕗 Simple and efficient React component to format dates with a "time ago" statement, e.g. '3 hours ago'.    
 [https://github.com/hustcc/timeago-react](https://github.com/hustcc/timeago-react)
 
 ### - planby
-- React based component for a quick implementation of Epg, schedules.      
+- React-based component for quick implementation of EPG schedules.      
 [https://github.com/karolkozer/planby](https://github.com/karolkozer/planby)
 
 ### - react-timeago
--  A simple time-ago component for ReactJs.        
+- A simple time-ago component for ReactJS.        
 [https://github.com/nmn/react-timeago](https://github.com/nmn/react-timeago)    
 
 ### - react-big-calendar
--  gcal/outlook like calendar component.   
+- Google Calendar/Outlook-like calendar component.   
 [https://github.com/jquense/react-big-calendar](https://github.com/jquense/react-big-calendar)    
 
 ### - react-chrono  
--  🕜 Modern Timeline Component for React.  
+- 🕜 Modern timeline component for React.  
 [https://github.com/prabhuignoto/react-chrono](https://github.com/prabhuignoto/react-chrono)     
 
 ### - relative-time-element   
@@ -601,7 +593,7 @@ https://github.com/nhn/tui.calendar/tree/main/apps/react-calendar
 https://github.com/wojtekmaj/react-calendar     
 
 
-## Data visualization  
+## Data Visualization  
 ### - react-chartjs-2  
 - React components for Chart.js, the most popular charting library.  
 https://github.com/reactchartjs/react-chartjs-2
@@ -611,7 +603,7 @@ https://github.com/reactchartjs/react-chartjs-2
 [https://github.com/TanStack/react-charts](https://github.com/TanStack/react-charts)   
 
 ### - react-apexcharts 
-- 📊 React Component for ApexCharts.    
+- 📊 React component for ApexCharts.    
 https://github.com/apexcharts/react-apexcharts   
 
 ### - VICTORY
@@ -619,7 +611,7 @@ https://github.com/apexcharts/react-apexcharts
 [https://formidable.com/open-source/victory/](https://formidable.com/open-source/victory/)   
 
 ### - visx
-- visx | visualization components.  
+- A collection of expressive, low-level visualization primitives for React.  
 [https://github.com/airbnb/visx](https://github.com/airbnb/visx)  
 
 ### - reagraph
@@ -631,7 +623,7 @@ https://github.com/reaviz/reagraph
 [https://nivo.rocks/](https://nivo.rocks/)   
 
 ### - polaris-viz
-- A collection of React and React native components that compose Shopify's data visualization system.    
+- A collection of React and React Native components that compose Shopify's data visualization system.    
 [https://github.com/Shopify/polaris-viz](https://github.com/Shopify/polaris-viz)   
 
 ### - react-data-table-component  
@@ -643,35 +635,31 @@ https://github.com/reaviz/reagraph
 [https://marmelab.com/react-admin/](https://marmelab.com/react-admin/)  
 
 ### - graphire 
-- An unopinionated react graph visualization library.    
+- An unopinionated React graph visualization library.    
 [https://github.com/flavioschneider/graphire](https://github.com/flavioschneider/graphire)  
 
 ### - glide-data-grid 
-- 🦝 Glide Data Grid is a no compromise, outrageously fast data grid for your React project, with rich rendering, first class accessibility, and full TypeScript support.      
+- 🦝 Glide Data Grid is a no-compromise, outrageously fast data grid for your React project, with rich rendering, first-class accessibility, and full TypeScript support.      
 [https://github.com/glideapps/glide-data-grid](https://github.com/glideapps/glide-data-grid)  
 
 ### - react-complex-tree 
-- Unopinionated Accessible Tree Component with Multi-Select and Drag-And-Drop.          
+- Unopinionated accessible tree component with multi-select and drag-and-drop.          
 [https://github.com/lukasbach/react-complex-tree](https://github.com/lukasbach/react-complex-tree)    
 
 ### - react-open-weather 
-- React open weather is a React Component loading forecast data from Various weather providers.            
+- React Open Weather is a React component that loads forecast data from various weather providers.            
 [https://github.com/farahat80/react-open-weather](https://github.com/farahat80/react-open-weather)    
 
 ### - react-calendar-heatmap 
-- An svg calendar heatmap inspired by github's contribution graph.            
+- An SVG calendar heatmap inspired by GitHub's contribution graph.            
 [https://github.com/kevinsqi/react-calendar-heatmap](https://github.com/kevinsqi/react-calendar-heatmap) 
 
-### - react-geo  
-- A set of geo related modules to use in combination with React, Ant Design and OpenLayers.                
-https://github.com/terrestris/react-geo  
-
 ### - react-circular-progressbar      
-- A circular progressbar component, built with SVG and extensively customizable.                 
+- A circular progress bar component, built with SVG and extensively customizable.                 
 https://github.com/kevinsqi/react-circular-progressbar  
 
 ### - react-inlinesvg     
-- AAn SVG loader component for ReactJS.                   
+- An SVG loader component for ReactJS.                   
 https://github.com/gilbarbara/react-inlinesvg      
 
 ### - toast-ui/react-chart        
@@ -683,11 +671,11 @@ https://github.com/nhn/tui.chart/tree/main/apps/react-chart
 https://github.com/desko27/react-call#readme   
 
 ### - react-graph-gallery          
-- Build interactive charts for the web                     
+- Build interactive charts for the web.                     
 https://www.react-graph-gallery.com/  
 
 ### - frolic-react         
-- React Component Library to Build Analytics Dashboard 10x Faster                      
+- React component library to build analytics dashboards 10x faster.                      
 https://github.com/frolicorg/frolic-react     
 
 ### - react-plock           
@@ -704,7 +692,7 @@ https://github.com/nick-keller/react-datasheet-grid
 - Composable charts built with React components.  
 https://recharts.org/
 
-## Drawing / Board / Text / Utilis editor 
+## Drawing / Board / Text / Utility Editors 
 ### - tldraw  
 - You can use this package to embed the tldraw editor in any React application.  
 [https://github.com/tldraw/tldraw](https://github.com/tldraw/tldraw)   
@@ -718,7 +706,7 @@ https://recharts.org/
 [https://github.com/zenoamaro/react-quill](https://github.com/zenoamaro/react-quill)   
 
 ### - react-beautiful-dnd 
-- Beautiful and accessible drag and drop for lists with React.  
+- Beautiful and accessible drag and drop for lists with React. No longer actively maintained; consider dnd-kit or Pragmatic drag and drop for new projects.  
 [https://github.com/atlassian/react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd)   
 
 ### - react-draggable 
@@ -726,15 +714,15 @@ https://recharts.org/
 https://github.com/react-grid-layout/react-draggable   
 
 ### - react-flow
-- library for building node based graphs.  
+- A library for building node-based graphs.  
 https://github.com/wbkd/react-flow   
  
 ### - React DnD
-- Drag and Drop for React.   
+- Drag and drop for React.   
 https://github.com/react-dnd/react-dnd/  
 
 ### - gridstack.js  
-- Mobile-friendly modern Typescript library for dashboard layout and creation.      
+- Mobile-friendly modern TypeScript library for dashboard layout and creation.      
 https://www.npmjs.com/package/gridstack  
 
 ### - dnd-kit  
@@ -742,24 +730,20 @@ https://www.npmjs.com/package/gridstack
 https://github.com/clauderic/dnd-kit  
 
 ### - React Color 
-- A Collection of Color Pickers from Sketch, Photoshop, Chrome, Github, Twitter, Material Design & more.  
+- A collection of color pickers from Sketch, Photoshop, Chrome, GitHub, Twitter, Material Design and more.  
 https://casesandberg.github.io/react-color/#usage-include  
 
 ### - react-colorful 
-- A tiny (2,8 KB) color picker component for React and Preact apps.    
+- A tiny (2.8 KB) color picker component for React and Preact apps.    
 https://github.com/omgovich/react-colorful  
 
 ### - react-color
-- 🎨 Is a tiny color picker widget component for React apps.      
+- 🎨 A tiny color picker widget component for React apps.      
 https://github.com/uiwjs/react-color 
 
 ### - tscircuit    
 - ⏣ React for Circuits.        
 https://github.com/tscircuit/tscircuit     
-
-### - frappe
-- A simple, interactive, modern gantt chart library for the web with drag, resize, dependencies and time scales.     
-[https://frappe.io/gantt](https://frappe.io/gantt) 
 
 ### - turnstone
 - React customisable autocomplete component with typeahead and grouped results from multiple APIs.       
@@ -770,7 +754,7 @@ https://github.com/tscircuit/tscircuit
 [https://codehike.org/](https://codehike.org/) 
 
 ### - verbum  
-- Verbum is a fully flexible text editor based on lexical framework.             
+- Verbum is a fully flexible text editor based on the Lexical framework.             
 [https://github.com/ozanyurtsever/verbum](https://github.com/ozanyurtsever/verbum) 
 
 ### - react-pin-field 
@@ -794,11 +778,11 @@ https://github.com/tscircuit/tscircuit
 [https://github.com/DominicTobias/react-image-crop](https://github.com/DominicTobias/react-image-crop)
 
 ### - react-tooltip        
-- react tooltip component.       
+- React tooltip component.       
 [https://github.com/ReactTooltip/react-tooltip](https://github.com/ReactTooltip/react-tooltip)
 
 ### - react-reader          
-- An ePub-reader for React, powered by Epub.js.         
+- An ePub reader for React, powered by Epub.js.         
 [https://github.com/gerhardsletten/react-reader](https://github.com/gerhardsletten/react-reader)
 
 ### - splitter         
@@ -818,7 +802,7 @@ https://typist.doist.dev/?path=/docs/readme--docs
 [https://github.com/albingroen/react-cmdk](https://github.com/albingroen/react-cmdk)
 
 ### - react-wrap-balancer           
-- Simple React Component That Makes Titles More Readable.               
+- Simple React component that makes titles more readable.               
 [https://github.com/shuding/react-wrap-balancer](https://github.com/shuding/react-wrap-balancer)
 
 ### - kmenu           
@@ -830,9 +814,9 @@ https://github.com/harshhhdev/kmenu
 https://github.com/Clariity/react-chessboard    
 
 
-## Productive
-### - frappe.io gantt
-- A simple, interactive, modern gantt chart library for the web with drag, resize, dependencies and time scales.   
+## Productivity
+### - Frappe Gantt
+- A simple, interactive, modern Gantt chart library for the web with drag, resize, dependencies and time scales.   
 [https://frappe.io/gantt](https://frappe.io/gantt)
 
 ### - react-arborist
@@ -847,11 +831,11 @@ https://github.com/Clariity/react-chessboard
 [https://www.npmjs.com/package/react-youtube](https://www.npmjs.com/package/react-youtube)  
 
 ### - react-lite-yt-embed 
-- React component version of lite-youtube-embed scaffolded with tsdx, which focus on visual performance, rendering just like the real thing but much faster.  
+- React component version of lite-youtube-embed, scaffolded with TSDX, focused on visual performance and rendering just like the real thing but much faster.  
 [https://github.com/kylemocode/react-lite-yt-embed](https://github.com/kylemocode/react-lite-yt-embed)   
 
 ### - lite-youtube-embed 
-- Provide videos with a supercharged focus on visual performance. This custom element renders just like the real thing but approximately 224× faster.  
+- Provides videos with a supercharged focus on visual performance. This custom element renders just like the real thing but approximately 224× faster.  
 [https://github.com/paulirish/lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed)   
 
 ### - react-photo-view 
@@ -869,15 +853,15 @@ https://github.com/Clariity/react-chessboard
 [https://react-leaflet.js.org/](https://react-leaflet.js.org/)   
 
 ### - Reactive Maps  
-- Build Geolocation Apps.      
+- Build geolocation apps.      
 [https://opensource.appbase.io/reactivemaps/](https://opensource.appbase.io/reactivemaps/)  
 
 ### - react-map-gl  
-- React friendly API wrapper around MapboxGL JS.        
+- React-friendly API wrapper around Mapbox GL JS.        
 https://github.com/visgl/react-map-gl      
 
 ### - react-simple-maps  
-- Create beautiful SVG maps in react with d3-geo and topojson using a declarative api.                
+- Create beautiful SVG maps in React with d3-geo and topojson using a declarative API.                
 [https://www.react-simple-maps.io/](https://www.react-simple-maps.io/) 
 
 ### - react-google-maps    
@@ -885,5 +869,5 @@ https://github.com/visgl/react-map-gl
 https://github.com/visgl/react-google-maps    
  
 ### - react-geo      
-- providing a large number of components to build modern mapping applications. It is used in combination with React, OpenLayers and Ant Design.                    
+- Provides a large number of components to build modern mapping applications. Used in combination with React, OpenLayers and Ant Design.                    
 https://terrestris.github.io/react-geo/docs/latest/#/Introduction       

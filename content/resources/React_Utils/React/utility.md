@@ -3,19 +3,19 @@ title: 🛠️ React Utility
 heading: "Utility"
 ---
 
-These websites can be references for your design ideas 
+Hooks, components and utilities for building React applications. 
 
-## From & input
+## Form & Input
 ### - react-hook-form
 - Performant, flexible and extensible forms with easy-to-use validation.  
 [https://github.com/react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)    
 
 ### - Formik
-- Formik is the world's most popular open source form library for React and React Native.  
+- Formik is the world's most popular open-source form library for React and React Native.  
 [https://formik.org/](https://formik.org/)  
 
 ### - react-ts-form  
-- Build maintainable, typesafe forms faster 🏃💨    
+- Build maintainable, type-safe forms faster 🏃💨    
 [https://github.com/iway1/react-ts-form](https://github.com/iway1/react-ts-form)    
 
 ### - react-zorm
@@ -23,19 +23,19 @@ These websites can be references for your design ideas
 [https://github.com/esamattis/react-zorm](https://github.com/esamattis/react-zorm)  
 
 ### - react-querybuilder  
-- The Query Builder Component for React.    
+- The query builder component for React.    
 https://react-querybuilder.js.org/   
 
 ### - @formity/react   
-- Build The Most Powerful Forms, Without The Hassle.      
+- Build the most powerful forms without the hassle.      
 https://www.formity.app/docs    
 
-### - REACT FINAL FORM
-- High performance subscription-based form state management for React.  
+### - React Final Form
+- High-performance subscription-based form state management for React.  
 [https://final-form.org/react/](https://final-form.org/react/)  
 
 ### - react-jsonschema-form
-- A React component for building Web forms from JSON Schema.    
+- A React component for building web forms from JSON Schema.    
 [https://github.com/rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) 
 
 ### - react-select-datepicker
@@ -43,7 +43,7 @@ https://www.formity.app/docs
 [https://www.npmjs.com/package/react-select-datepicker](https://www.npmjs.com/package/react-select-datepicker) 
 
 ### - schedule-x  
-- JavaScript event calendar. Modern alternative to fullcalendar and react-big-calendar.   
+- JavaScript event calendar. Modern alternative to FullCalendar and react-big-calendar.   
 https://github.com/schedule-x/schedule-x    
 
 ### - react-timezone-select  
@@ -51,11 +51,11 @@ https://github.com/schedule-x/schedule-x
 https://github.com/ndom91/react-timezone-select   
 
 ### - react-prosemirror      
-- A fully featured library for safely integrating ProseMirror and React.       
+- A fully-featured library for safely integrating ProseMirror and React.       
 https://github.com/nytimes/react-prosemirror       
 
 ### - react-google-autocomplete
-- React components for google places API.      
+- React components for Google Places API.      
 [https://github.com/ErrorPro/react-google-autocomplete](https://github.com/ErrorPro/react-google-autocomplete) 
 
 ### - react-flag-kit
@@ -71,63 +71,59 @@ https://github.com/nytimes/react-prosemirror
 [https://github.com/NadavShaar/react-grid-table](https://github.com/NadavShaar/react-grid-table)   
 
 ### - react-simple-star-rating
--  A simple react component for adding a star rating to your project.      
+- A simple React component for adding a star rating to your project.      
 [https://github.com/awran5/react-simple-star-rating](https://github.com/awran5/react-simple-star-rating)   
 
-### - verbum
--  Verbum is a fully flexible text editor based on lexical framework.        
-[https://github.com/ozanyurtsever/verbum](https://github.com/ozanyurtsever/verbum)    
-
 ### - react-terminal-ui
--  A terminal react component with support for light and dark modes.          
+- A terminal React component with support for light and dark modes.          
 [https://github.com/jonmbake/react-terminal-ui](https://github.com/jonmbake/react-terminal-ui)  
 
 ### - react-spreadsheet-grid
--  An Excel-like grid component for React with custom cell editors, performant scroll & resizable columns.            
+- An Excel-like grid component for React with custom cell editors, performant scroll and resizable columns.            
 [https://github.com/denisraslov/react-spreadsheet-grid](https://github.com/denisraslov/react-spreadsheet-grid) 
 
 ### - emoji-mart
--  🏪 One component to pick them all.            
+- 🏪 One component to pick them all.            
 [https://github.com/missive/emoji-mart](https://github.com/missive/emoji-mart)
 
 ### - ka-table
--  Lightweight MIT React Table component with Sorting, Filtering, Grouping, Virtualization, Editing and many more.              
+- Lightweight MIT-licensed React table component with sorting, filtering, grouping, virtualization, editing and more.              
 [https://github.com/komarovalexander/ka-table](https://github.com/komarovalexander/ka-table)
 
 ### - mantine-datatable
--  A table component for your Mantine data-rich applications.        
+- A table component for your Mantine data-rich applications.        
 https://github.com/icflorescu/mantine-datatable    
 
 ### - Fixed Data Table 2  
-- FixedDataTable is a React component for building and presenting data in a flexible, powerful way.          
+- Fixed Data Table is a React component for building and presenting data in a flexible, powerful way.          
 https://schrodinger.github.io/fixed-data-table-2/     
  
 ### - react-search-box
--  🎨 An autocomplete search box built with and for React.        
+- 🎨 An autocomplete search box built with and for React.        
 [https://github.com/ghoshnirmalya/react-search-box](https://github.com/ghoshnirmalya/react-search-box)    
 
 ### - fortune-sheet
--  A drop-in javascript spreadsheet library that provides rich features like Excel and Google Sheets.          
+- A drop-in JavaScript spreadsheet library that provides rich features like Excel and Google Sheets.          
 [https://github.com/ruilisi/fortune-sheet](https://github.com/ruilisi/fortune-sheet)    
 
 ### - markdoc  
--  A powerful, flexible, Markdown-based authoring framework.            
+- A powerful, flexible, Markdown-based authoring framework.            
 [https://github.com/markdoc/markdoc](https://github.com/markdoc/markdoc)  
 
 ### - starlight    
--  Make your docs shine with Starlight              
+- Make your docs shine with Starlight.              
 https://starlight.astro.build/    
 
 ### - react-markdown    
--  Markdown component for React  
+- Markdown component for React.  
 [https://github.com/remarkjs/react-markdown](https://github.com/remarkjs/react-markdown) 
 
 ### - mdx-editor    
--  A rich text editor React component for markdown  
+- A React rich-text editor component for Markdown.  
 https://github.com/mdx-editor/editor  
 
 ### - react-simple-keyboard    
--  React Virtual Keyboard - Customizable, responsive and lightweight    
+- React virtual keyboard — customizable, responsive and lightweight.    
 [https://github.com/hodgef/react-simple-keyboard](https://github.com/hodgef/react-simple-keyboard)  
 
 ### - virtual-keyboard     
@@ -135,59 +131,55 @@ https://github.com/mdx-editor/editor
 https://virtual-keyboard.js.org/react/   
 
 ### - react-qrcode-logo     
--  React + Typescript component to generate a QR Code with custom colors and logo.      
+- React + TypeScript component to generate a QR code with custom colors and logo.      
 https://github.com/gcoro/react-qrcode-logo    
 
 ### - react-use-exceljs     
--  A thin wrapper around the exceljs package that uses file-saver for generating excel files.        
+- A thin wrapper around the ExcelJS package that uses file-saver for generating Excel files.        
 https://github.com/dadamssg/react-use-exceljs  
 
 ### - react-signature-pad-wrapper    
--  A React wrapper for signature pad.          
+- A React wrapper for signature pad.          
 https://github.com/michaeldzjap/react-signature-pad-wrapper  
 
 ### - react-multivalue-text-input      
--  An analog clock for your React app.          
+- A text input component for React which maintains and displays a collection of entered values as an array of strings.          
 https://www.npmjs.com/package/react-multivalue-text-input 
 
 ### - react-clock     
--  A text input component for React which maintains and displays a collection of entered values as an array of strings.          
+- An analog clock for your React app.          
 https://github.com/wojtekmaj/react-clock    
 
 ### - react-hcaptcha     
--  hCaptcha Component Library for ReactJS and Preact.            
+- hCaptcha component library for ReactJS and Preact.            
 https://github.com/hCaptcha/react-hcaptcha 
 
 ### - react-day-picker         
--  DayPicker is a customizable date picker component for React, with native TypeScript support.                 
+- DayPicker is a customizable date picker component for React, with native TypeScript support.                 
 https://github.com/gpbl/react-day-picker  
 
 ### - tagify         
--  🔖 lightweight, efficient Tags input component in Vanilla JS / React / Angular / Vue.                   
+- 🔖 Lightweight, efficient tags input component for Vanilla JS, React, Angular and Vue.                   
 https://github.com/yairEO/tagify    
 
-### - react-hcaptcha            
--  hCaptcha Component Library for ReactJS and Preact.                     
-https://github.com/hCaptcha/react-hcaptcha       
-
 ### - react-tag-autocomplete              
--  ⚛️ A simple, accessible, tagging component ready to drop into your React projects.                       
+- ⚛️ A simple, accessible tagging component ready to drop into your React projects.                       
 https://github.com/i-like-robots/react-tag-autocomplete  
 
 ### - @doist/typist                
--  The mighty Tiptap-based rich-text editor that powers Doist products.                         
+- The mighty Tiptap-based rich-text editor that powers Doist products.                         
 https://github.com/Doist/typist  
 
 ### - plate                  
--  The rich-text editor for React.                           
+- The rich-text editor for React.                           
 https://github.com/udecode/plate   
  
 ### - BlockNote                    
--  A React Rich Text Editor that's block-based (Notion style) and extensible.  
+- A React rich-text editor that's block-based (Notion-style) and extensible.  
 https://github.com/TypeCellOS/BlockNote  
 
 ### - react-speech-recognition                      
--  💬Speech recognition for your React app.    
+- 💬 Speech recognition for your React app.    
 https://github.com/JamesBrill/react-speech-recognition   
 
 
@@ -205,7 +197,7 @@ https://github.com/JohannesKlauss/react-hotkeys-hook
 
 ## Loading / Progress
 ### - react-lazyload    
-- Lazy load your component, image or anything matters the performance.      
+- Lazy load your component, image or anything else that matters for performance.      
 https://github.com/twobin/react-lazyload  
 
 ### - react-lazy-load     
@@ -217,11 +209,11 @@ https://github.com/loktar00/react-lazy-load
 https://github.com/caseywebdev/react-list  
 
 ### - react-lazy-load-image-component        
-- React Component to lazy load images and components using a HOC to track window scroll position.        
+- React component to lazy-load images and components using a HOC to track window scroll position.        
 https://github.com/Aljullu/react-lazy-load-image-component    
 
 ### - TanStack Virtual          
-- Headless UI for Virtualizing Large Element Lists.          
+- Headless UI for virtualizing large element lists.          
 https://tanstack.com/virtual/v3    
 
 ### - react-window            
@@ -233,13 +225,13 @@ https://github.com/bvaughn/react-window
 https://github.com/bvaughn/react-virtualized     
 
 
-## Data related
-### - tinybas  
+## Data Stores
+### - TinyBase  
 - The reactive data store for local‑first apps.    
 https://github.com/tinyplex/tinybase  
 
 
-## Code related
+## Code
 ### - react-textarea-code-editor  
 - A simple code editor with syntax highlighting.  
 [https://github.com/uiwjs/react-textarea-code-editor](https://github.com/uiwjs/react-textarea-code-editor) 
@@ -265,23 +257,23 @@ https://github.com/codesandbox/sandpack
 https://github.com/code-hike/bright   
 
 ### - sugar-high      
-- Super lightweight syntax highlighter for JSX, 1KB after minified and gizpped.            
+- Super-lightweight syntax highlighter for JSX, 1 kB minified and gzipped.            
 https://sugar-high.vercel.app/    
 
 
 ## Interactions
 ### - liveblocks  
-- making it easy to convert an existing application into a real‑time collaborative experience.     
+- Makes it easy to convert an existing application into a real-time collaborative experience.     
 [https://liveblocks.io/](https://liveblocks.io/) 
 
 
-## Payment
+## Payments
 ### - React Stripe.js  
 - React components for Stripe.js and Stripe Elements.     
 [https://stripe.com/docs/stripe-js/react](https://stripe.com/docs/stripe-js/react)  
 
 ### - react-payment-inputs 
-- A React Hook & Container to help with payment card input fields.     
+- A React Hook and Container to help with payment card input fields.     
 [https://github.com/medipass/react-payment-inputs](https://github.com/medipass/react-payment-inputs)  
 
 ## Status  
@@ -291,24 +283,24 @@ https://sugar-high.vercel.app/
 
 ## Movement 
 ### - @use-gesture/react
-- Bread n butter utility for component-tied mouse/touch gestures in React and Vanilla Javascript.   
+- Bread-and-butter utility for component-tied mouse/touch gestures in React and Vanilla JavaScript.   
 [https://www.npmjs.com/package/@use-gesture/react](https://www.npmjs.com/package/@use-gesture/react)  
 
-## Documents format  
+## Document Formats  
 ### - react-pdf   
-- React renderer for creating PDF files on the browser and server.  
+- React renderer for creating PDF files in the browser and on the server.  
 [https://github.com/diegomura/react-pdf](https://github.com/diegomura/react-pdf)  
 
 ### - pdfslick    
-- View and Interact with PDFs in React, SolidJS, Svelte and JavaScript apps.    
+- View and interact with PDFs in React, SolidJS, Svelte and JavaScript apps.    
 https://github.com/pdfslick/pdfslick   
 
 ### - react-print-pdf   
-- Build and generate PDF using React 📄 UI kit for PDFs and print documents.    
+- Build and generate PDFs using React. 📄 A UI kit for PDFs and print documents.    
 https://github.com/OnedocLabs/react-print-pdf
 
 ### - jscanify      
-- jscanify is an open-source pure Javascript implemented mobile document scanner designed to run in any Javascript environment for free.      
+- An open-source mobile document scanner implemented in pure JavaScript, designed to run for free in any JavaScript environment.      
 https://colonelparrot.github.io/jscanify/  
 
 
@@ -333,11 +325,11 @@ https://colonelparrot.github.io/jscanify/
 
 ## Files  
 ### - chonky      
-- A File Browser for React    
+- A file browser for React.    
 [https://chonky.io/](https://chonky.io/)   
 
 ### - uppy       
-- Sleek, modular open source JavaScript file uploader.       
+- Sleek, modular open-source JavaScript file uploader.       
 [https://uppy.io/](https://uppy.io/)    
 
 ### - filepond       
@@ -360,7 +352,7 @@ https://pqina.nl/filepond/
 [https://github.com/nhn/tui.image-editor](https://github.com/nhn/tui.image-editor)    
 
 ### - react-avatar-editor  
-- Small avatar & profile picture component. Resize and crop uploaded images using a intuitive user interface.        
+- Small avatar and profile picture component. Resize and crop uploaded images using an intuitive user interface.        
 [https://github.com/mosch/react-avatar-editor](https://github.com/mosch/react-avatar-editor)    
 
 ### - remotion   
@@ -376,7 +368,7 @@ https://pqina.nl/filepond/
 [https://github.com/vercel/satori](https://github.com/vercel/satori)      
 
 ### - react-document-picture-in-picture    
-- Feature-packed and optimised React component for Chrome's new Document Picture-in-Picture API.            
+- Feature-packed and optimized React component for Chrome's Document Picture-in-Picture API.            
 https://github.com/martinshaw/react-document-picture-in-picture   
 
 ### - Unpic      
@@ -384,7 +376,7 @@ https://github.com/martinshaw/react-document-picture-in-picture
 https://unpic.pics/img/react/      
 
 
-## Chat bot
+## Chatbots
 ### - urban-bot 
 - The universal chatbot library based on React.     
 [https://github.com/urban-bot/urban-bot](https://github.com/urban-bot/urban-bot)  
@@ -394,13 +386,13 @@ https://unpic.pics/img/react/
 - Internationalize your web apps on the client & server.  
 [https://formatjs.io/](https://formatjs.io/) 
 
-## Others Utilis
+## Other Utilities
 ### - click-to-component 
-- Option+Click React components in your browser to instantly open the source in VS Code.    
+- Option-click (Alt-click on Windows/Linux) React components in your browser to instantly open the source in VS Code.    
 [https://github.com/ericclemmons/click-to-component](https://github.com/ericclemmons/click-to-component) 
 
 ### - react-paginate  
-- A ReactJS component that creates a pagination.      
+- A ReactJS component that creates pagination.      
 [https://github.com/AdeleD/react-paginate](https://github.com/AdeleD/react-paginate)  
 
 ### - react-virtual  
@@ -424,7 +416,7 @@ https://unpic.pics/img/react/
 [https://github.com/ZeeCoder/use-resize-observer](https://github.com/ZeeCoder/use-resize-observer)  
 
 ### - next-translate         
-- Next.js plugin + i18n API for Next.js 🌍 - Load page translations and use them in an easy way!          
+- Next.js plugin and i18n API for Next.js 🌍. Load page translations and use them easily.          
 https://github.com/aralroca/next-translate   
 
 
@@ -438,9 +430,9 @@ https://github.com/aralroca/next-translate
 https://github.com/zalify/easy-email       
 
 
-## CSS utilis
+## CSS Utilities
 ### - Classnames
-- A simple JavaScript utility for conditionally joining classNames together.    
+- A simple JavaScript utility for conditionally joining class names together.    
 https://github.com/JedWatson/classnames  
 
 ### - Dripsy
@@ -448,11 +440,11 @@ https://github.com/JedWatson/classnames
 https://www.dripsy.xyz/    
 
 ### - @emotion/react
--  CSS-in-JS library designed for high performance style composition.    
+- CSS-in-JS library designed for high-performance style composition.    
 https://github.com/emotion-js/emotion      
 
 ### - panda-css  
--  CSS-in-JS with build time generated styles, RSC compatible, multi-variant support, and best-in-class developer experience.      
+- CSS-in-JS with build-time generated styles, RSC compatible, multi-variant support, and a best-in-class developer experience.      
 https://panda-css.com/       
 
 
@@ -464,11 +456,11 @@ https://github.com/vercel/react-tweet
 
 ## Utils
 ### - usehooks-ts  
--  A React hooks library, ready to use, written in typescript.      
+- A React hooks library, ready to use, written in TypeScript.      
 https://usehooks-ts.com/    
 
 ### - @uidotdev/usehooks  
--  A collection of modern, server-safe React hooks – from the ui.dev team.        
+- A collection of modern, server-safe React hooks from the ui.dev team.        
 https://usehooks.com/   
 
 ### - react-scan  
@@ -476,11 +468,11 @@ https://usehooks.com/
 https://github.com/aidenybai/react-scan/tree/main  
 
 ### - beautiful-react-hooks      
--  🔥 A collection of beautiful and (hopefully) useful React hooks to speed-up your components and hooks development 🔥       
+- 🔥 A collection of beautiful and (hopefully) useful React hooks to speed up your components and hooks development 🔥       
 https://github.com/antonioru/beautiful-react-hooks    
 
 ### - pyodide       
--  Pyodide is a Python distribution for the browser and Node.js based on WebAssembly.          
+- Pyodide is a Python distribution for the browser and Node.js based on WebAssembly.          
 https://github.com/pyodide/pyodide  
 
 ### - react-use
@@ -496,51 +488,50 @@ https://github.com/lukeed/clsx
 https://github.com/dcastil/tailwind-merge
 
 ### - nuqs
-- Type safe URL query state for React.  
+- Type-safe URL query state for React.  
 https://nuqs.47ng.com/
 
 ## AI / ML / DL
 ### - Vercel AI SDK
--  An open source library for building AI-powered user interfaces.  
+- An open-source library for building AI-powered user interfaces.  
 https://sdk.vercel.ai/docs  
 
 ### - transformers.js    
--  transformers.js react tutorial.    
+- Transformers.js React tutorial.    
 https://huggingface.co/docs/transformers.js/tutorials/react    
 
 ## Fetch / API
 ### - SWR      
--  React Hooks for Data Fetching.         
+- React hooks for data fetching.         
 https://swr.vercel.app
 
 ### - React Hyper Fetch      
--  Integrate with any API. Simple, TypeSafeTypeSafe, Fast.           
+- Integrate with any API. Simple, type-safe, fast.           
 https://hyperfetch.bettertyped.com/  
 
 ### - react-query        
--  Powerful asynchronous state management for TS/JS, React, Solid, Vue, Svelte and Angular.             
-https://www.npmjs.com/package/react-query    
+- Powerful asynchronous state management for TypeScript/JavaScript, React, Solid, Vue, Svelte and Angular.             
+https://tanstack.com/query/latest    
 
 
 ### - Axios
-- Promise based HTTP client for browsers and Node.  
+- Promise-based HTTP client for browsers and Node.js.  
 https://axios-http.com/
 
 ### - ky
 - Tiny fetch wrapper with retries and hooks.  
 https://github.com/sindresorhus/ky
 
-## Navigate
+## Navigation
 ### - TanStack Router       
 -  Modern and scalable routing for React applications.        
 https://tanstack.com/router/latest    
 
 ## Others
 ### - watermark-js-plus        
--  watermark for the browser.          
+- Watermark for the browser.          
 https://github.com/zhensherlock/watermark-js-plus          
 
 ### - react-error-boundary
 - Reusable error boundaries with sensible defaults.  
 https://github.com/bvaughn/react-error-boundary
-

@@ -3,21 +3,17 @@ title: Readings
 heading: "Readings"
 ---
 
-## Cheatsheet / Tutorials
+## Cheatsheets / Tutorials
 ### - All React + TypeScript Cheatsheets
 - Cheatsheets for experienced React developers getting started with TypeScript.    
 https://github.com/typescript-cheatsheets/react  
-
-### - React Docs BETA
-- Latest react docs of using Hooks rather than classes.      
-https://beta.reactjs.org/  
 
 ### - best-of-react  
 - 🏆 A ranked list of awesome React open-source libraries and tools. Updated weekly.       
 https://github.com/LukasMasuch/best-of-react#animations    
 
 ### - awesome-react    
-- A collection of awesome things regarding React ecosystem.         
+- A collection of awesome things regarding the React ecosystem.         
 https://github.com/enaqx/awesome-react   
 
 
@@ -26,23 +22,23 @@ https://github.com/enaqx/awesome-react
 https://react-typescript-cheatsheet.netlify.app/
 
 ### - React Docs - Learn
-- Official step by step tutorial for modern React.  
+- Official step-by-step tutorial for modern React.  
 https://react.dev/learn
 
-## Blog
-### - TkDodo's blog     
+## Blogs
+### - TkDodo's Blog     
 https://tkdodo.eu/blog/  
 
 ### - Overreacted       
 https://overreacted.io/   
 
-### - logrocket      
+### - LogRocket      
 https://blog.logrocket.com/
  
-### - maximeheckel     
+### - Maxime Heckel     
 https://blog.maximeheckel.com/
 
-### - robinwieruch     
+### - Robin Wieruch     
 https://www.robinwieruch.de/blog/
 
 ### - Josh W. Comeau
@@ -67,5 +63,5 @@ https://react.statuscode.com/
 https://thisweekinreact.com/   
 
 ### - React Newsletter         
-- React Newsletter      
+- A newsletter covering React news, articles and resources.      
 https://reactnewsletter.com/issues  

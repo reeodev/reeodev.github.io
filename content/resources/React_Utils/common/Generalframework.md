@@ -3,20 +3,20 @@ title: General Framework
 heading: "General framework"
 ---
 
-These websites can be references for your design ideas 
+State management libraries, frameworks and desktop tooling for modern web apps. 
 
-## General State framework
+## General State Management
 
 ### Recoil
 - A state management library for React.  
 [https://recoiljs.org/](https://recoiljs.org/)
 
 ### Redux
-- A Predictable State Container for JS Apps.  
+- A predictable state container for JavaScript apps.  
 [https://redux.js.org/](https://redux.js.org/)
 
 ### MobX
-- Simple, scalable state management with OOP.  
+- Simple, scalable state management using OOP.  
 [https://mobx.js.org/README.html](https://mobx.js.org/README.html)
 
 ### xstate.js
@@ -32,7 +32,7 @@ These websites can be references for your design ideas
 [https://github.com/pmndrs/jotai](https://github.com/pmndrs/jotai)  
 
 ### little-state-machine  
-- 📠 React custom hook for persist state management.      
+- 📠 React custom hook for persistent state management.      
 [https://github.com/beekai-oss/little-state-machine](https://github.com/beekai-oss/little-state-machine)  
 
 ### xoid 
@@ -55,7 +55,7 @@ https://github.com/LegendApp/legend-state
 - Tiny state manager that works across frameworks.  
 https://github.com/nanostores/nanostores
 
-## General framework
+## General Frameworks
 ### Next.js
 - The React Framework for Production.  
 https://nextjs.org/  
@@ -65,7 +65,7 @@ https://nextjs.org/
 https://www.gatsbyjs.com/  
 
 ### Vite
-- Next Generation Frontend Tooling.  
+- Next-generation frontend tooling.  
 https://vitejs.dev/    
 
 ### Remix
@@ -81,8 +81,8 @@ https://reactrouter.com/
 - Framework for building React Native apps.  
 https://expo.dev/
 
-## Desktop apps development
-### - tauri
+## Desktop App Development
+### - Tauri
 - Build smaller, faster, and more secure desktop applications with a web frontend.  
 https://github.com/tauri-apps/tauri  
 
@@ -91,18 +91,18 @@ https://github.com/tauri-apps/tauri
 https://github.com/neutralinojs/neutralinojs  
 
 ### - Electron
-- Build cross platform desktop apps with web technology.  
+- Build cross-platform desktop apps with web technologies.  
 https://www.electronjs.org/
 
-## Desktop Extention
+## Desktop Extensions
 ### - plasmo
 - The browser extension framework.     
 https://github.com/PlasmoHQ/plasmo  
   
 
-## Other framework 
+## Other Frameworks 
 ### - docusaurus  
-- Build optimized websites quickly, focus on your content.       
+- Build optimized websites quickly and focus on your content.       
 https://docusaurus.io/    
 
 ### - Nextra    
@@ -114,12 +114,12 @@ https://nextra.site/
 - Docs framework built on Next.js and MDX.  
 https://fumadocs.vercel.app/
 
-## React related framework
-### qwik  
+## React-Related Frameworks
+### Qwik  
 - Deliver instant apps at scale.      
 https://qwik.builder.io/
 
-### preactjs
+### Preact
 - Fast 3kB alternative to React with the same modern API.    
 https://preactjs.com/
 
@@ -128,8 +128,8 @@ https://preactjs.com/
 https://astro.build/  
 
 
-## React enhancement
-### million.js  
+## React Enhancements
+### Million.js  
 - Make React 70% faster.     
 https://million.dev/  
 
@@ -139,7 +139,7 @@ https://million.dev/
 - 🤱🏻 Turn any webpage into a desktop app with Rust.           
 https://github.com/tw93/Pake?tab=readme-ov-file    
 
-## Data fetching
+## Data Fetching
 
 ### - TanStack Query
 - Async state management: caching, refetching and mutations.  
@@ -152,4 +152,3 @@ https://swr.vercel.app/
 ### - Apollo Client
 - GraphQL client with normalized caching.  
 https://www.apollographql.com/docs/react
-

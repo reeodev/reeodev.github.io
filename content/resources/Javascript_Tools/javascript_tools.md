@@ -1,14 +1,14 @@
 ---
-title: 🔧 Javascript Tools
-heading: "Javascript tools"
+title: 🔧 JavaScript Tools
+heading: "JavaScript Tools"
 ---
 
-These websites can be references for your design ideas 
+Tools for writing, building, testing and maintaining JavaScript and TypeScript. 
 
-## Typescript related
+## TypeScript Related
 
 ### - quicktype
-- Convert JSON into gorgeous, typesafe code in any language.  
+- Convert JSON into gorgeous, type-safe code in any language.  
 [https://quicktype.io/](https://quicktype.io/)
 
 ### - TypeScript Playground
@@ -40,7 +40,7 @@ https://stylelint.io/
 ## Build Tools
 
 ### - Vite
-- Next generation frontend tooling (build tool + dev server).  
+- Next-generation frontend tooling (build tool + dev server).  
 [https://vitejs.dev/](https://vitejs.dev/)
 
 
@@ -53,7 +53,7 @@ https://esbuild.github.io/
 https://rollupjs.org/
 
 ### - SWC
-- Rust based JS and TS compiler used by Next.js.  
+- Rust-based JS and TS compiler used by Next.js.  
 https://swc.rs/
 
 ### - Bun
@@ -65,7 +65,7 @@ https://bun.sh/
 https://deno.com/
 
 ### - Turborepo
-- High performance build system for monorepos.  
+- High-performance build system for monorepos.  
 https://turborepo.com/
 
 ## Package Management
@@ -75,7 +75,7 @@ https://turborepo.com/
 [https://bundlephobia.com/](https://bundlephobia.com/)
 
 ### - pnpm
-- Fast, disk efficient package manager.  
+- Fast, disk-efficient package manager.  
 https://pnpm.io/
 
 ### - Yarn
@@ -85,7 +85,7 @@ https://yarnpkg.com/
 ## Testing
 
 ### - Vitest
-- Vite native unit test framework.  
+- Vite-native unit test framework.  
 https://vitest.dev/
 
 ### - Jest
@@ -93,6 +93,5 @@ https://vitest.dev/
 https://jestjs.io/
 
 ### - Playwright
-- End to end testing for modern web apps.  
+- End-to-end testing for modern web apps.  
 https://playwright.dev/
-

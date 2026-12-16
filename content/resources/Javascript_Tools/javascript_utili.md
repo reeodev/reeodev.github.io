@@ -1,25 +1,25 @@
 ---
-title: 📚 Javascript Library
-heading: "Javascript library"
+title: 📚 JavaScript Libraries
+heading: "JavaScript Libraries"
 ---
 
-These websites can be references for your design ideas 
+Libraries and tools that make JavaScript development easier. 
 
-## Utilis
+## Utilities
 ### - fast-copy
 - A blazing fast deep object copier.     
 [https://github.com/planttheidea/fast-copy](https://github.com/planttheidea/fast-copy)
 
 ### - minisearch  
-- Tiny and powerful JavaScript full-text search engine for browser and Node.     
+- Tiny and powerful JavaScript full-text search engine for browsers and Node.js.     
 [https://github.com/lucaong/minisearch](https://github.com/lucaong/minisearch)
 
 ### - date-fns
-- Modern date utility library with tree shaking.  
+- Modern date utility library with tree-shaking support.  
 https://date-fns.org/
 
 ### - Day.js
-- 2kB date library with a Moment.js compatible API.  
+- 2 kB date library with a Moment.js-compatible API.  
 https://day.js.org/
 
 ### - Lodash
@@ -31,10 +31,10 @@ https://lodash.com/
 https://github.com/validatorjs/validator.js
 
 ### - uuid
-- RFC compliant UUID generation.  
+- RFC-compliant UUID generation.  
 https://github.com/uuidjs/uuid
 
-## Generative
+## Generators & Runners
 ### - nanoid
 - A tiny (130 bytes), secure, URL-friendly, unique string ID generator for JavaScript.   
 [https://github.com/ai/nanoid/](https://github.com/ai/nanoid/)
@@ -48,25 +48,25 @@ https://github.com/uuidjs/uuid
 [https://github.com/slashd-analytics/run](https://github.com/slashd-analytics/run)  
 
 
-## Documents related 
+## Documents 
 ### - jsPDF
 - A library to generate PDFs in JavaScript.     
 [https://github.com/parallax/jsPDF](https://github.com/parallax/jsPDF)
 
 ### - tesseract.js  
-- Pure Javascript OCR for more than 100 Languages 📖🎉🖥       
+- Pure JavaScript OCR for more than 100 languages 📖🎉🖥       
 [https://github.com/naptha/tesseract.js](https://github.com/naptha/tesseract.js)
 
 ### - compromise  
-- modest natural-language processing        
+- A modest natural-language processing library.        
 [https://github.com/spencermountain/compromise](https://github.com/spencermountain/compromise)    
 
 ### - wallpaper    
-- Manage the desktop wallpaper          
+- Manage the desktop wallpaper.          
 https://github.com/sindresorhus/wallpaper     
 
 ### - psd   
-- Fast zero-dependency PSD parser for the web and Node.js          
+- Fast, zero-dependency PSD parser for the web and Node.js.          
 https://github.com/webtoon/psd      
 
 
@@ -82,7 +82,7 @@ https://github.com/exceljs/exceljs
 - Create and modify PDFs in JavaScript.  
 https://pdf-lib.js.org/
 
-## Live related  
+## Networking & Real-Time  
 ### - WebRTC
 - Web applications and sites to capture and optionally stream audio and/or video media.   
 [https://webrtc.github.io/samples/](https://webrtc.github.io/samples/)
@@ -111,8 +111,8 @@ https://peerjs.com/
 - Online JavaScript Minifier/Compressor. Provides an API. Simple and Fast.   
 [https://www.toptal.com/developers/javascript-minifier/](https://www.toptal.com/developers/javascript-minifier/)
 
-## Payment 
-### - stripe  
+## Payments 
+### - Stripe  
 - Build a web or mobile integration to accept payments online or in person.     
 [https://stripe.com/docs](https://stripe.com/docs)  
 
@@ -121,23 +121,23 @@ https://peerjs.com/
 [https://github.com/paypal/paypal-js](https://github.com/paypal/paypal-js)
 
 
-## Computer vision (Images processing)  
+## Computer Vision (Image Processing)  
 ### - Jimp 
 - An image processing library written entirely in JavaScript for Node, with zero external or native dependencies.    
 [https://github.com/oliver-moran/jimp](https://github.com/oliver-moran/jimp)
 
 ### - sharp 
-- High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library.     
+- High-performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library.     
 [https://github.com/lovell/sharp](https://github.com/lovell/sharp)
 
 ### - smartcrop.js  
-- Content aware image cropping.         
+- Content-aware image cropping.         
 [https://github.com/jwagner/smartcrop.js/](https://github.com/jwagner/smartcrop.js/)  
 
 
-## - Form / Data  
+## Form / Data  
 ### - yup   
-- Dead simple Object schema validation.    
+- Dead simple object schema validation.    
 [https://github.com/jquense/yup#stringmaxlimit-number--ref-message-string--function-schema](https://github.com/jquense/yup#stringmaxlimit-number--ref-message-string--function-schema)
 
 ### - joi   
@@ -162,12 +162,12 @@ https://github.com/ChrisCavs/aimless.js
 
 
 ### - Ajv
-- JSON schema validator with compiled validators.  
+- JSON Schema validator with compiled validators.  
 https://ajv.js.org/
 
-## - CLI
+## CLI
 ### - commander.js  
-- node.js command-line interfaces made easy.      
+- Node.js command-line interfaces made easy.      
 [https://github.com/tj/commander.js](https://github.com/tj/commander.js)    
 
 ### - minimist  
@@ -191,7 +191,7 @@ https://ajv.js.org/
 [https://github.com/bokub/gradient-string](https://github.com/bokub/gradient-string)  
 
 ### - chalk-animation 
-- Colorful animations in terminal output            
+- Colorful animations in terminal output.            
 https://github.com/bokub/chalk-animation     
 
 
@@ -208,13 +208,13 @@ https://github.com/sindresorhus/ora
 - Interactive command line prompts.  
 https://github.com/SBoudrias/Inquirer.js
 
-## - Others
+## Others
 ### - JS-Interpreter  
 - A sandboxed JavaScript interpreter in JavaScript.        
 [https://github.com/NeilFraser/JS-Interpreter](https://github.com/NeilFraser/JS-Interpreter)  
 
 ### - vm2    
-- Advanced vm/sandbox for Node.js.          
+- Advanced VM/sandbox for Node.js. (Discontinued and no longer maintained; not recommended for running untrusted code.)          
 [https://github.com/patriksimek/vm2](https://github.com/patriksimek/vm2)  
 
 ### - Puppeteer
@@ -224,4 +224,3 @@ https://pptr.dev/
 ### - Cheerio
 - jQuery-like HTML parsing and scraping.  
 https://cheerio.js.org/
-

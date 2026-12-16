@@ -11,11 +11,11 @@ These websites can be references for your design ideas.
 [https://github.com/juliangarnier/anime/](https://github.com/juliangarnier/anime/)
 
 ### - Lottie
-- Lottie is a library parses After Effects animations exported as json with Bodymovin and renders them natively on mobile and web!      
+- Lottie is a library that parses After Effects animations exported as JSON with Bodymovin and renders them natively on mobile and web!      
 [http://airbnb.io/lottie/#/README](http://airbnb.io/lottie/#/README)
 
 ### - vivus.js
-- JavaScript library to make drawing animation on SVG.       
+- JavaScript library for making drawing animations on SVG.       
 [https://github.com/maxwellito/vivus](https://github.com/maxwellito/vivus)
 
 ### - flip  
@@ -31,9 +31,9 @@ https://gsap.com/
 - Design and run interactive animations in real time.  
 https://rive.app/
 
-## Click / Hover interaction
+## Click / Hover Interaction
 ### - micron.js
-- Add Interactions to different DOM Elements.  
+- Add interactions to different DOM elements.  
 [https://webkul.github.io/micron/](https://webkul.github.io/micron/)
 
 ### - Animate.css
@@ -45,13 +45,13 @@ https://rive.app/
 [https://elrumordelaluz.github.io/csshake/](https://elrumordelaluz.github.io/csshake/)
 
 
-## Scroll effect
+## Scroll Effects
 ### - Animate On Scroll 
 - Small library to animate elements on your page as you scroll.    
 [https://michalsnik.github.io/aos/](https://michalsnik.github.io/aos/)
 
 ### - ScrollReveal
-- for easily animating elements as they enter/leave the viewport.     
+- Library for easily animating elements as they enter or leave the viewport.     
 [https://scrollrevealjs.org/](https://scrollrevealjs.org/)
 
 ### - pagePiling.js
@@ -59,7 +59,7 @@ https://rive.app/
 [https://github.com/alvarotrigo/pagePiling.js](https://github.com/alvarotrigo/pagePiling.js)
 
 ### - Embla Carousel  
-- PA lightweight carousel library with fluid motion and great swipe precision.     
+- A lightweight carousel library with fluid motion and great swipe precision.     
 [https://www.embla-carousel.com/](https://www.embla-carousel.com/)  
 
 
@@ -71,7 +71,7 @@ https://github.com/darkroomengineering/lenis
 - Smooth scrolling with parallax and in-view detection.  
 https://github.com/locomotivemtl/locomotive-scroll
 
-## Swip / Drag effect
+## Swipe / Drag Effects
 ### - Swiper
 - The Most Modern Mobile Touch Slider.      
 [https://swiperjs.com/](https://swiperjs.com/)
@@ -89,9 +89,9 @@ https://github.com/locomotivemtl/locomotive-scroll
 - Tiny toast notifications with no dependencies.  
 https://github.com/apvarun/toastify-js
 
-## Text effect
+## Text Effects
 ### - typed.js
-- Enter in any string, and watch it type at the speed you've set, backspace what it's typed, and begin a new sentence for however many strings you've set.   
+- Enter any string and watch it type at your chosen speed, backspace what it typed, and begin a new sentence for each additional string you've set.   
 [https://github.com/mattboldt/typed.js/](https://github.com/mattboldt/typed.js/)
 
 ### - textillate.js
@@ -102,7 +102,7 @@ https://github.com/apvarun/toastify-js
 - The Most Versatile JavaScript Animated Typing Utility on the Planet.    
 [https://github.com/alexmacarthur/typeit](https://github.com/alexmacarthur/typeit)
 
-### - codejar
+### - CodeJar
 - An embeddable code editor for the browser.     
 [https://github.com/antonmedv/codejar](https://github.com/antonmedv/codejar)  
 
@@ -111,21 +111,21 @@ https://github.com/apvarun/toastify-js
 - Split text into elements for staggered CSS effects.  
 https://splitting.js.org/
 
-## Data visualization
+## Data Visualization
 ### - Chart.js
 - Simple yet flexible JavaScript charting for designers & developers.  
 [https://www.chartjs.org/](https://www.chartjs.org/)
 
 ### - D3.js
-- For manipulating documents based on data.  
+- JavaScript library for manipulating documents based on data.  
 [https://d3js.org/](https://d3js.org/)
 
 ### - Tabulator
-- Easy to use, simple to code, fully featured, interactive JavaScript tables.    
+- Easy-to-use, simple-to-code, fully featured, interactive JavaScript tables.    
 [http://tabulator.info/](http://tabulator.info/)
 
 ### - monaco-editor  
-- A browser based code editor.      
+- A browser-based code editor.      
 [https://github.com/microsoft/monaco-editor](https://github.com/microsoft/monaco-editor)
 
 
@@ -137,7 +137,7 @@ https://echarts.apache.org/
 - Charting library for statistical and scientific charts.  
 https://plotly.com/javascript/
 
-## 3D related
+## 3D Related
 ### - Vanta.js
 - Animated website backgrounds in a few lines of code.    
 [https://www.vantajs.com/?effect=dots](https://www.vantajs.com/?effect=dots)
@@ -150,7 +150,7 @@ https://threejs.org/
 - Full 3D engine with physics and editor tooling.  
 https://www.babylonjs.com/
 
-## Audio related
+## Audio Related
 ### - howler.js
 - Audio library for the modern web.     
 [https://howlerjs.com/](https://howlerjs.com/)

@@ -1,18 +1,18 @@
 ---
-title: 🛠️ HTML Utilis
+title: 🛠️ HTML Utilities
 heading: "Utility"
 ---
 
-These websites can be references for your design ideas.   
+HTML utilities for forms, inputs, QR codes, Markdown, maps and more.   
 
 ## Input Checking
 ### - Cleave.js
-- Format your ```<input/>``` content when you are typing.     
+- Format your `<input/>` content while you are typing.     
 [https://nosir.github.io/cleave.js/](https://nosir.github.io/cleave.js/)
 
-## Input Utilis
+## Input Utilities
 ### - feedbackplus
-- Screenshotting and screenshot editing for your feedback forms with JavaScript.       
+- Take and edit screenshots for your feedback forms with JavaScript.       
 [https://github.com/ColonelParrot/feedbackplus](https://github.com/ColonelParrot/feedbackplus)
 
 ### - Choices.js
@@ -29,16 +29,16 @@ https://imask.js.org/
 
 ## QR code
 ### - QRCanvas
--  QRCode generator written in pure javascript.     
+- QR code generator written in pure JavaScript.     
 [https://github.com/gera2ld/qrcanvas?from=thosefree.com](https://github.com/gera2ld/qrcanvas?from=thosefree.com)
 
 ## Markdown
 ### - md-block
--  Render styleable Markdown in your HTML. Uses marked under the hood.      
+- Render stylable Markdown in your HTML. Uses marked under the hood.      
 [https://md-block.verou.me/](https://md-block.verou.me/)
 
 ### - marked
-- Fast markdown parser and compiler.  
+- Fast Markdown parser and compiler.  
 https://marked.js.org/
 
 ### - DOMPurify
@@ -55,7 +55,7 @@ https://github.com/cure53/DOMPurify
 https://github.com/ankane/mapkick.js    
 
 ### - MapLibre GL JS
-- Open source vector maps for the browser.  
+- Open-source vector maps for the browser.  
 https://maplibre.org/
 
 ### - OpenLayers
@@ -74,4 +74,3 @@ https://codemirror.net/
 ### - ProseMirror
 - Toolkit for building rich text editors.  
 https://prosemirror.net/
-

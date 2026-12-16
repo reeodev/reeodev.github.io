@@ -3,11 +3,11 @@ title: Native utility
 heading: "Utility"
 ---
 
-These websites can be references for your design ideas 
+Utilities for storage, navigation, gestures and more in React Native. 
 
 ## Storage
 ### - react-native-mmkv-storage
-- An ultra fast (0.0002s read/write), small & encrypted mobile key-value storage framework for React Native written in C++ using JSI.      
+- An ultra-fast (0.0002s read/write), small, encrypted mobile key-value storage framework for React Native written in C++ using JSI.      
 [https://github.com/ammarahm-ed/react-native-mmkv-storage](https://github.com/ammarahm-ed/react-native-mmkv-storage)   
 
 ### - react-native-mmkv  
@@ -25,9 +25,9 @@ https://github.com/mrousavy/react-native-mmkv
 https://github.com/mmazzarolo/react-native-modal-datetime-picker     
 
 
-## Communications utilis  
+## Communications Utilities  
 ### react-native-share    
-- About Social share, sending simple data to other apps.        
+- Share content and send simple data to other apps.        
 [https://github.com/react-native-share/react-native-share](https://github.com/react-native-share/react-native-share) 
 
 
@@ -43,9 +43,9 @@ https://github.com/osamaqarem/react-native-image-colors
 https://github.com/doublesymmetry/react-native-track-player   
 
 
-## Navigate   
+## Navigation   
 ### Expo Router   
-- The new File-based router for universal React Native apps!  
+- File-based router for universal React Native apps.  
 https://github.com/expo/router  
 
 ### solito    
@@ -61,7 +61,7 @@ https://reactnavigation.org/
 - A desktop debugging platform for mobile developers.    
 https://github.com/facebook/flipper  
 
-## UI & gesture
+## UI & Gesture
 
 ### - react-native-svg
 - SVG rendering for React Native.  
@@ -70,4 +70,3 @@ https://github.com/software-mansion/react-native-svg
 ### - react-native-gesture-handler
 - Native gesture handling for React Native.  
 https://docs.swmansion.com/react-native-gesture-handler/
-

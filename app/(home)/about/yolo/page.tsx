@@ -5,7 +5,7 @@ import { mdxComponents } from '@/components/mdx';
 import { pageMetadata } from '@/lib/site';
 import { source } from '@/lib/source';
 
-export const metadata = pageMetadata('/about/yolo', 'Yolo');
+export const metadata = pageMetadata('/about/yolo', 'About');
 
 export default async function AboutPage() {
   const page = source.getPage(['about', 'yolo']);
