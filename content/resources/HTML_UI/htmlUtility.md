@@ -30,7 +30,7 @@ https://imask.js.org/
 ## QR code
 ### - QRCanvas
 - QR code generator written in pure JavaScript.     
-[https://github.com/gera2ld/qrcanvas?from=thosefree.com](https://github.com/gera2ld/qrcanvas?from=thosefree.com)
+[https://github.com/gera2ld/qrcanvas](https://github.com/gera2ld/qrcanvas)
 
 ## Markdown
 ### - md-block

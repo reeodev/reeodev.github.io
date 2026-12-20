@@ -1,6 +1,6 @@
 ---
 title: General Framework
-heading: "General framework"
+heading: "General Framework"
 ---
 
 State management libraries, frameworks and desktop tooling for modern web apps. 

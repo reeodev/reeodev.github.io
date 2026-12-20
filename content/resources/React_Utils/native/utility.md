@@ -1,5 +1,5 @@
 ---
-title: Native utility
+title: Native Utility
 heading: "Utility"
 ---
 

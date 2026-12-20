@@ -3,7 +3,7 @@ title: 🎬 Animations
 heading: "Animations"
 ---
 
-These websites can be references for your design ideas.   
+These websites can serve as references for your design ideas.   
 
 ## Animations 
 ### - anime.js
@@ -15,7 +15,7 @@ These websites can be references for your design ideas.
 [http://airbnb.io/lottie/#/README](http://airbnb.io/lottie/#/README)
 
 ### - vivus.js
-- JavaScript library for making drawing animations on SVG.       
+- JavaScript library for creating SVG drawing animations.       
 [https://github.com/maxwellito/vivus](https://github.com/maxwellito/vivus)
 
 ### - flip  

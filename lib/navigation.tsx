@@ -31,7 +31,7 @@ export const layoutOptions: BaseLayoutProps = {
         { text: 'General', url: resourceUrls.general },
         { text: 'HTML', url: resourceUrls.html },
         { text: 'CSS', url: resourceUrls.css },
-        { text: 'Javascript', url: resourceUrls.javascript },
+        { text: 'JavaScript', url: resourceUrls.javascript },
         { text: 'React', url: resourceUrls.react },
         { text: 'Vue', url: resourceUrls.vue },
       ],
